@@ -7,7 +7,8 @@
 - [主要角色 Wiki](wiki.md)
 - [导演第一阶段 · 小琼峰内的入门教育](volumes/stage-01.md)
 - [首批精读 · 第 1–5 章](batches/batch-001.md)
+- [第二批精读 · 第 6–10 章](batches/batch-002.md)
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-第 5 章以十年跳时收束幼年入门批次。全书总纲和第一阶段根据连续精读更新。
+十年跳时后，师兄妹分赴两地历练。全书总纲和第一阶段根据连续精读更新。
