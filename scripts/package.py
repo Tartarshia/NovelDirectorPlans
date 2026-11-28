@@ -123,8 +123,21 @@ if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('command',choices=['export','validate','archive'])
     parser.add_argument('--source',type=Path)
+    parser.add_argument('--book', choices=['yishizhizun', 'shixiong-wenjian'], default='yishizhizun')
     args=parser.parse_args()
-    if args.command=='export':
+    if args.book == 'shixiong-wenjian':
+        import wenjian_package
+
+        if args.command == 'export':
+            if not args.source:
+                parser.error('export requires --source')
+            result = wenjian_package.export(args.source.resolve())
+        elif args.command == 'validate':
+            result = wenjian_package.validate(local=args.source)
+        else:
+            result = wenjian_package.archive()
+        print(json.dumps(result))
+    elif args.command=='export':
         if not args.source: parser.error('export requires --source')
         export(args.source.resolve())
     elif args.command=='validate': validate()

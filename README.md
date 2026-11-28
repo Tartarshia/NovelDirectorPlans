@@ -7,6 +7,7 @@
 | 作品 | 作者 | 导演规划 |
 | --- | --- | --- |
 | 《一世之尊》 | 爱潜水的乌贼 | [进入本书目录](books/yishizhizun/README.md) |
+| 《我师兄实在太稳健了》 | 言归正传 | [进入本书目录](books/shixiong-wenjian/README.md) |
 
 [版本发布](https://github.com/Tartarshia/NovelDirectorPlans/releases)
 

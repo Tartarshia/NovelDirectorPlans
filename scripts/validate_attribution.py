@@ -58,4 +58,15 @@ def validate(source=None):
  assert all(u['kind']=='narration' for u in units(131,74))
  return {'status':'ok','chapters':len(actual),'paragraphs':sum(e['paragraphs'] for e in actual),'units':sum(e['units'] for e in actual),'open_questions':sum(e['open_questions'] for e in actual),'source_offsets_verified':bool(originals),'scope':'coverage_and_selected_editorial_regressions_not_full_semantic_proof'}
 if __name__=='__main__':
- p=argparse.ArgumentParser();p.add_argument('--source',type=Path);args=p.parse_args();print(json.dumps(validate(args.source)))
+ parser = argparse.ArgumentParser(description=__doc__)
+ parser.add_argument('--source', type=Path)
+ parser.add_argument('--book', choices=['yishizhizun', 'shixiong-wenjian'], default='yishizhizun')
+ args = parser.parse_args()
+ if args.book == 'shixiong-wenjian':
+  import wenjian_package
+
+  result = wenjian_package.validate(local=args.source)
+  result['scope'] = 'scene_evidence_and_selected_paragraph_attribution'
+ else:
+  result = validate(args.source)
+ print(json.dumps(result))
