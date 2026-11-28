@@ -44,7 +44,8 @@
 - [第三十批精读 · 第 107–108 章及阶段收束](batches/batch-030.md)
 - [第三十一批精读 · 第 109–111 章](batches/batch-031.md)
 - [第三十二批精读 · 第 112–113 章](batches/batch-032.md)
+- [第三十三批精读 · 第 114 章](batches/batch-033.md)
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到临东花楼除妖，长寿从残魂获悉有人雇凶袭齐源。全书总纲随连续精读更新。
+已读到皖江雨旧事、蒯思身份和门内大比提前的消息。全书总纲随连续精读更新。
