@@ -7,7 +7,7 @@ import subprocess
 import zipfile
 from pathlib import Path
 
-from index_wenjian import BOOK_ID, SOURCE_SHA, digest, hash_file, read_json, write_json
+from index_wenjian import BOOK_ID, SOURCE_SHA, digest, hash_file, index_epub, read_json, write_json
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'books' / BOOK_ID
@@ -232,18 +232,41 @@ def archive():
     return {'archive': target.name, 'sha256': hash_file(target), 'files': len(members)}
 
 
+def audit_source(local, epub):
+    catalog, originals = index_epub(epub)
+    require(catalog == read_json(local / 'catalog.json'), 'Rebuilt EPUB catalog differs from local index')
+    indexed = {path.stem for path in (local / 'source-chapters').glob('*.json')}
+    require(indexed == {entry['id'] for entry in catalog['chapters']}, 'Local source inventory mismatch')
+    for entry, chapter in zip(catalog['chapters'], originals, strict=True):
+        require(get_chapter(local, entry) == chapter['paragraphs'], entry['id'] + ': EPUB text mismatch')
+    status = validate(local=local)
+    return {**status, 'spine_entries': catalog['spine_count'],
+            'indexed_paragraphs': sum(entry['paragraph_count'] for entry in catalog['chapters']),
+            'landed_paragraphs': sum(entry['paragraph_count']
+                                     for entry in catalog['chapters'][:status['landed']])}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('command', choices=['settle', 'recover'])
+    parser.add_argument('command', choices=['settle', 'recover', 'audit'])
     parser.add_argument('local', type=Path)
     parser.add_argument('--chapter')
+    parser.add_argument('--epub', type=Path)
     args = parser.parse_args()
     local = args.local.resolve()
     if local.is_relative_to(ROOT):
         parser.error('The local reading checkpoint must stay outside this repository')
     if args.command == 'settle' and not args.chapter:
         parser.error('settle requires --chapter')
-    print(json.dumps(settle(local, args.chapter) if args.command == 'settle' else recover(local)))
+    if args.command == 'audit' and not args.epub:
+        parser.error('audit requires --epub')
+    if args.command == 'settle':
+        result = settle(local, args.chapter)
+    elif args.command == 'recover':
+        result = recover(local)
+    else:
+        result = audit_source(local, args.epub)
+    print(json.dumps(result))
 
 
 if __name__ == '__main__':

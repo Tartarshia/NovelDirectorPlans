@@ -36,4 +36,6 @@ python ../NovelDirectorPlans/scripts/validate_attribution.py --book shixiong-wen
 python ../NovelDirectorPlans/scripts/package.py archive --book shixiong-wenjian
 ```
 
+阶段收束时在导出后运行 `python ../NovelDirectorPlans/scripts/wenjian_package.py audit $work --epub $edition`。此检查重新解析整个 EPUB，逐一比对正文、番外的本地原文副本、目录及当前已读记录。
+
 散列、段号、场景覆盖、回执和清单由程序检查，意图、演绎与知情边界由导演稿做语义复核。导出清单、压缩包与本书书籍目录隔离。公开推送或创建 Release 需另行取得用户授权。
