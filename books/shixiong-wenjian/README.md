@@ -38,7 +38,8 @@
 - [第二十五批精读 · 第 93–95 章](batches/batch-025.md)
 - [第二十六批精读 · 第 96–97 章及阶段收束](batches/batch-026.md)
 - [第二十七批精读 · 第 98–100 章](batches/batch-027.md)
+- [第二十八批精读 · 第 101–103 章](batches/batch-028.md)
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到战后转丹、齐源归峰，长寿派纸队赴南海。全书总纲随连续精读更新。
+已读到长寿纸身查明鸦神教争夺香火，安水大典开幕。全书总纲随连续精读更新。
