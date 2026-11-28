@@ -13,6 +13,7 @@
 - [第四批精读 · 第 16–20 章](batches/batch-004.md)
 - [第五批精读 · 第 21 章及阶段收束](batches/batch-005.md)
 - [第六批精读 · 第 22–24 章](batches/batch-006.md)
+- [第七批精读 · 第 25–29 章](batches/batch-007.md)
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
