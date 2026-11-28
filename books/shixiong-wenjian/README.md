@@ -11,6 +11,7 @@
 - [导演第四阶段 · 海神香火与重返山门](volumes/stage-04.md)
 - [导演第五阶段 · 道藏入殿与来势暗转](volumes/stage-05.md)
 - [导演第六阶段 · 战后归位与南海因果](volumes/stage-06.md)
+- [导演第七阶段 · 小琼峰旧信与临东探访](volumes/stage-07.md)
 - [首批精读 · 第 1–5 章](batches/batch-001.md)
 - [第二批精读 · 第 6–10 章](batches/batch-002.md)
 - [第三批精读 · 第 11–15 章](batches/batch-003.md)
@@ -41,7 +42,8 @@
 - [第二十八批精读 · 第 101–103 章](batches/batch-028.md)
 - [第二十九批精读 · 第 104–106 章](batches/batch-029.md)
 - [第三十批精读 · 第 107–108 章及阶段收束](batches/batch-030.md)
+- [第三十一批精读 · 第 109–111 章](batches/batch-031.md)
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读完第六导演阶段。敖乙受任，龙族守沿海，长寿回小琼峰报南海暂稳。全书总纲随连续精读更新。
+已读到皖江雨寄来两封信，长寿以纸人代齐源赴临东。全书总纲随连续精读更新。
