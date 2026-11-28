@@ -26,7 +26,8 @@
 - [第十五批精读 · 第 59–60 章](batches/batch-015.md)
 - [第十六批精读 · 第 61–65 章](batches/batch-016.md)
 - [第十七批精读 · 第 66–69 章](batches/batch-017.md)
+- [第十八批精读 · 第 70–74 章](batches/batch-018.md)
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到长寿与月老立下誓约、纸道人首次赴坊镇归来。全书总纲随连续精读更新。
+已读到敖乙来山论道，长寿在连环阵外当众露出一层修为。全书总纲随连续精读更新。
