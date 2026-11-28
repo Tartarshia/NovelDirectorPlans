@@ -7,6 +7,7 @@
 - [主要角色 Wiki](wiki.md)
 - [导演第一阶段 · 小琼峰入门与北洲初历](volumes/stage-01.md)
 - [导演第二阶段 · 丹房与助师安排](volumes/stage-02.md)
+- [导演第三阶段 · 东海请柬与长寿自筹渡劫](volumes/stage-03.md)
 - [首批精读 · 第 1–5 章](batches/batch-001.md)
 - [第二批精读 · 第 6–10 章](batches/batch-002.md)
 - [第三批精读 · 第 11–15 章](batches/batch-003.md)
@@ -15,7 +16,8 @@
 - [第六批精读 · 第 22–24 章](batches/batch-006.md)
 - [第七批精读 · 第 25–29 章](batches/batch-007.md)
 - [第八批精读 · 第 30–32 章](batches/batch-008.md)
+- [第九批精读 · 第 33–36 章](batches/batch-009.md)
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到齐源渡劫成浊仙。全书总纲随连续精读更新。
+已读到齐源成浊仙，度仙门赴东海荡妖大会。全书总纲随连续精读更新。
