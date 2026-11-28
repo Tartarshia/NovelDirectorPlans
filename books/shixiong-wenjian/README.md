@@ -32,7 +32,8 @@
 - [第二十批精读 · 第 78–80 章](batches/batch-020.md)
 - [第二十一批精读 · 第 81–83 章](batches/batch-021.md)
 - [第二十二批精读 · 第 84–86 章](batches/batch-022.md)
+- [第二十三批精读 · 第 87–89 章](batches/batch-023.md)
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到西南前锋覆没、度仙门封山，半年后西北出现来队。全书总纲随连续精读更新。
+已读到度仙门两路迎敌、护山阵破，酒乌启封第一只锦囊。全书总纲随连续精读更新。
