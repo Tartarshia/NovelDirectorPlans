@@ -8,6 +8,7 @@
 - [导演第一阶段 · 小琼峰入门与北洲初历](volumes/stage-01.md)
 - [导演第二阶段 · 丹房与助师安排](volumes/stage-02.md)
 - [导演第三阶段 · 东海请柬与长寿自筹渡劫](volumes/stage-03.md)
+- [导演第四阶段 · 海神香火与重返山门](volumes/stage-04.md)
 - [首批精读 · 第 1–5 章](batches/batch-001.md)
 - [第二批精读 · 第 6–10 章](batches/batch-002.md)
 - [第三批精读 · 第 11–15 章](batches/batch-003.md)
@@ -21,7 +22,8 @@
 - [第十一批精读 · 第 43–45 章](batches/batch-011.md)
 - [第十二批精读 · 第 46–48 章](batches/batch-012.md)
 - [第十三批精读 · 第 49–55 章及阶段收束](batches/batch-013.md)
+- [第十四批精读 · 第 56–58 章](batches/batch-014.md)
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到长寿南海渡劫、随怪鱼上岸并从悟境醒来。全书总纲随连续精读更新。
+已读到熊寨立海神像，长寿避回度仙门外围。全书总纲随连续精读更新。
