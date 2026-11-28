@@ -14,7 +14,8 @@
 - [第五批精读 · 第 21 章及阶段收束](batches/batch-005.md)
 - [第六批精读 · 第 22–24 章](batches/batch-006.md)
 - [第七批精读 · 第 25–29 章](batches/batch-007.md)
+- [第八批精读 · 第 30–32 章](batches/batch-008.md)
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-师兄妹分赴两地历练，北洲初历结束后在小琼峰重聚。全书总纲随连续精读更新。
+已读到齐源渡劫成浊仙。全书总纲随连续精读更新。
