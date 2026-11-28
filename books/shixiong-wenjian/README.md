@@ -27,7 +27,8 @@
 - [第十六批精读 · 第 61–65 章](batches/batch-016.md)
 - [第十七批精读 · 第 66–69 章](batches/batch-017.md)
 - [第十八批精读 · 第 70–74 章](batches/batch-018.md)
+- [第十九批精读 · 第 75–77 章及阶段收束](batches/batch-019.md)
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到敖乙来山论道，长寿在连环阵外当众露出一层修为。全书总纲随连续精读更新。
+已读完第四导演阶段。第二趟坊镇收束，南海有人开始追查海神真身。全书总纲随连续精读更新。
