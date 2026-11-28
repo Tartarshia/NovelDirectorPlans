@@ -18,7 +18,8 @@
 - [第八批精读 · 第 30–32 章](batches/batch-008.md)
 - [第九批精读 · 第 33–36 章](batches/batch-009.md)
 - [第十批精读 · 第 37–42 章](batches/batch-010.md)
+- [第十一批精读 · 第 43–45 章](batches/batch-011.md)
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到东海荡妖大会、长寿与敖乙各自争输、有琴玄雅夺宝。全书总纲随连续精读更新。
+已读到东海大会归峰、齐源交接峰务。全书总纲随连续精读更新。
