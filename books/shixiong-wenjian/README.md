@@ -9,6 +9,7 @@
 - [导演第二阶段 · 丹房与助师安排](volumes/stage-02.md)
 - [导演第三阶段 · 东海请柬与长寿自筹渡劫](volumes/stage-03.md)
 - [导演第四阶段 · 海神香火与重返山门](volumes/stage-04.md)
+- [导演第五阶段 · 道藏入殿与来势暗转](volumes/stage-05.md)
 - [首批精读 · 第 1–5 章](batches/batch-001.md)
 - [第二批精读 · 第 6–10 章](batches/batch-002.md)
 - [第三批精读 · 第 11–15 章](batches/batch-003.md)
@@ -28,7 +29,8 @@
 - [第十七批精读 · 第 66–69 章](batches/batch-017.md)
 - [第十八批精读 · 第 70–74 章](batches/batch-018.md)
 - [第十九批精读 · 第 75–77 章及阶段收束](batches/batch-019.md)
+- [第二十批精读 · 第 78–80 章](batches/batch-020.md)
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读完第四导演阶段。第二趟坊镇收束，南海有人开始追查海神真身。全书总纲随连续精读更新。
+已读到长寿进入道藏内殿、酒玖出关，元泽在三教源流大会筹备驻地受侵。全书总纲随连续精读更新。
