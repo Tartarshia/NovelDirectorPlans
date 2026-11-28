@@ -23,7 +23,8 @@
 - [第十二批精读 · 第 46–48 章](batches/batch-012.md)
 - [第十三批精读 · 第 49–55 章及阶段收束](batches/batch-013.md)
 - [第十四批精读 · 第 56–58 章](batches/batch-014.md)
+- [第十五批精读 · 第 59–60 章](batches/batch-015.md)
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到熊寨立海神像，长寿避回度仙门外围。全书总纲随连续精读更新。
+已读到长寿正式归峰、灵娥抄《稳字经》。全书总纲随连续精读更新。
