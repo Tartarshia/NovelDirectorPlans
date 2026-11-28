@@ -19,7 +19,8 @@
 - [第九批精读 · 第 33–36 章](batches/batch-009.md)
 - [第十批精读 · 第 37–42 章](batches/batch-010.md)
 - [第十一批精读 · 第 43–45 章](batches/batch-011.md)
+- [第十二批精读 · 第 46–48 章](batches/batch-012.md)
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到东海大会归峰、齐源交接峰务。全书总纲随连续精读更新。
+已读到长寿湖底闭关，敖乙离开东海龙宫。全书总纲随连续精读更新。
