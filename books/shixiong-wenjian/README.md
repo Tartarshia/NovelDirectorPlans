@@ -10,6 +10,7 @@
 - [导演第三阶段 · 东海请柬与长寿自筹渡劫](volumes/stage-03.md)
 - [导演第四阶段 · 海神香火与重返山门](volumes/stage-04.md)
 - [导演第五阶段 · 道藏入殿与来势暗转](volumes/stage-05.md)
+- [导演第六阶段 · 战后归位与南海因果](volumes/stage-06.md)
 - [首批精读 · 第 1–5 章](batches/batch-001.md)
 - [第二批精读 · 第 6–10 章](batches/batch-002.md)
 - [第三批精读 · 第 11–15 章](batches/batch-003.md)
@@ -36,7 +37,8 @@
 - [第二十四批精读 · 第 90–92 章](batches/batch-024.md)
 - [第二十五批精读 · 第 93–95 章](batches/batch-025.md)
 - [第二十六批精读 · 第 96–97 章及阶段收束](batches/batch-026.md)
+- [第二十七批精读 · 第 98–100 章](batches/batch-027.md)
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读完第五导演阶段。度厄平定围攻，长寿战后奉掌门之召。全书总纲随连续精读更新。
+已读到战后转丹、齐源归峰，长寿派纸队赴南海。全书总纲随连续精读更新。
