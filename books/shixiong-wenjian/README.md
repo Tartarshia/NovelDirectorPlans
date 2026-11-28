@@ -35,7 +35,8 @@
 - [第二十三批精读 · 第 87–89 章](batches/batch-023.md)
 - [第二十四批精读 · 第 90–92 章](batches/batch-024.md)
 - [第二十五批精读 · 第 93–95 章](batches/batch-025.md)
+- [第二十六批精读 · 第 96–97 章及阶段收束](batches/batch-026.md)
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到小琼峰引敌入阵、东谷藏身弟子遇袭，神字壹号现身。全书总纲随连续精读更新。
+已读完第五导演阶段。度厄平定围攻，长寿战后奉掌门之召。全书总纲随连续精读更新。
