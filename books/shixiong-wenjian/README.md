@@ -98,6 +98,7 @@
 - [第七十三批精读 · 第 210–211 章](batches/batch-073.md)
 - [第七十四批精读 · 第 212–213 章](batches/batch-074.md)
 - [第七十五批精读 · 第 214–215 章](batches/batch-075.md)
+- [第七十六批精读 · 第 216 章](batches/batch-076.md)
 - [第十七阶段收束复核](reviews/stage-17-review.md)
 - [第十六阶段收束复核](reviews/stage-16-review.md)
 - [第十五阶段收束复核](reviews/stage-15-review.md)
