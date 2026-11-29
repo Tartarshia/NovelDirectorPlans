@@ -59,10 +59,12 @@
 - [第四十二批精读 · 第 134–135 章](batches/batch-042.md)
 - [第四十三批精读 · 第 136–137 章](batches/batch-043.md)
 - [第四十四批精读 · 第 138–139 章](batches/batch-044.md)
+- [第四十五批精读 · 第 140–141 章](batches/batch-045.md)
+- [第十阶段收束复核](reviews/stage-10-review.md)
 - [第九阶段收束复核](reviews/stage-09-review.md)
 - [第八阶段收束复核](reviews/stage-08-review.md)
 - [第七阶段收束复核](reviews/stage-07-review.md)
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到玄都会见长寿、交托龙族入天，以及玄都在南海战后显身。全书总纲随连续精读更新。
+已读到南海两路赠礼、纸身自号长庚，以及长寿闭关参悟两符。全书总纲随连续精读更新。
