@@ -66,6 +66,8 @@
 - [第四十七批精读 · 第 145–146 章](batches/batch-047.md)
 - [第四十八批精读 · 第 147–149 章](batches/batch-048.md)
 - [第四十九批精读 · 第 150 章](batches/batch-049.md)
+- [第五十批精读 · 第 151–152 章](batches/batch-050.md)
+- [第十二阶段收束复核](reviews/stage-12-review.md)
 - [第十一阶段收束复核](reviews/stage-11-review.md)
 - [第十阶段收束复核](reviews/stage-10-review.md)
 - [第九阶段收束复核](reviews/stage-09-review.md)
@@ -74,4 +76,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到庙院争端暂歇、赵公明另用旧法，以及长寿准备再教灵娥。全书总纲随连续精读更新。
+已读到小琼峰授业、皖江雨轮回线索，以及长寿与玄雅并列领队。全书总纲随连续精读更新。
