@@ -15,6 +15,7 @@
 - [导演第八阶段 · 门内大比开场](volumes/stage-08.md)
 - [导演第九阶段 · 天庭传讯与齐源新计](volumes/stage-09.md)
 - [导演第十阶段 · 南海预警与龙族危局](volumes/stage-10.md)
+- [导演第十一阶段 · 江林儿归山](volumes/stage-11.md)
 - [首批精读 · 第 1–5 章](batches/batch-001.md)
 - [第二批精读 · 第 6–10 章](batches/batch-002.md)
 - [第三批精读 · 第 11–15 章](batches/batch-003.md)
@@ -60,6 +61,7 @@
 - [第四十三批精读 · 第 136–137 章](batches/batch-043.md)
 - [第四十四批精读 · 第 138–139 章](batches/batch-044.md)
 - [第四十五批精读 · 第 140–141 章](batches/batch-045.md)
+- [第四十六批精读 · 第 142–144 章](batches/batch-046.md)
 - [第十阶段收束复核](reviews/stage-10-review.md)
 - [第九阶段收束复核](reviews/stage-09-review.md)
 - [第八阶段收束复核](reviews/stage-08-review.md)
@@ -67,4 +69,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到南海两路赠礼、纸身自号长庚，以及长寿闭关参悟两符。全书总纲随连续精读更新。
+已读到江林儿回山、向仙霖峰讨说法，并从长寿处私下得知皖江雨死讯。全书总纲随连续精读更新。
