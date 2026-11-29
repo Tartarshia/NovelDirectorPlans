@@ -85,6 +85,8 @@
 - [第六十二批精读 · 第 178–180 章](batches/batch-062.md)
 - [第六十三批精读 · 第 181–184 章](batches/batch-063.md)
 - [第六十四批精读 · 第 185–188 章](batches/batch-064.md)
+- [第六十五批精读 · 第 189–190 章](batches/batch-065.md)
+- [第十六阶段收束复核](reviews/stage-16-review.md)
 - [第十五阶段收束复核](reviews/stage-15-review.md)
 - [第十四阶段收束复核](reviews/stage-14-review.md)
 - [第十三阶段收束复核](reviews/stage-13-review.md)
@@ -97,4 +99,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到小琼峰安置熊伶俐、灵娥受术、云霄赠画引动天威，以及季无忧掩护。全书总纲随连续精读更新。
+已读到云霄送画后告辞、有琴玄雅问明旧援并守密，以及小琼峰扩养和长寿盘点金仙劫准备。全书总纲随连续精读更新。
