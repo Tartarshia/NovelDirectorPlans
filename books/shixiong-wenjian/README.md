@@ -57,10 +57,11 @@
 - [第四十批精读 · 第 131–132 章](batches/batch-040.md)
 - [第四十一批精读 · 第 133 章](batches/batch-041.md)
 - [第四十二批精读 · 第 134–135 章](batches/batch-042.md)
+- [第四十三批精读 · 第 136–137 章](batches/batch-043.md)
 - [第九阶段收束复核](reviews/stage-09-review.md)
 - [第八阶段收束复核](reviews/stage-08-review.md)
 - [第七阶段收束复核](reviews/stage-07-review.md)
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到长寿预警南海、托梦敖乙，以及文净在隐谷部署。全书总纲随连续精读更新。
+已读到敖乙率龙军接战、文净放出血翅黑蚊，以及百凡殿圣像异动。全书总纲随连续精读更新。
