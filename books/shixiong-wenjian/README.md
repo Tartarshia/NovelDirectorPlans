@@ -95,6 +95,7 @@
 - [第七十批精读 · 第 203–205 章](batches/batch-070.md)
 - [第七十一批精读 · 第 206–207 章](batches/batch-071.md)
 - [第七十二批精读 · 第 208–209 章](batches/batch-072.md)
+- [第七十三批精读 · 第 210–211 章](batches/batch-073.md)
 - [第十七阶段收束复核](reviews/stage-17-review.md)
 - [第十六阶段收束复核](reviews/stage-16-review.md)
 - [第十五阶段收束复核](reviews/stage-15-review.md)
@@ -109,4 +110,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到万林筠协作研发、婚前布置基本就位，以及长寿收到东行三万里之召。全书总纲随连续精读更新。
+已读到玄都携长寿本体隐入龙宫、月老到门前贺喜，以及玉帝化身在礼队中。全书总纲随连续精读更新。
