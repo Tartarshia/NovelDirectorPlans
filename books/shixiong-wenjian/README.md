@@ -49,8 +49,9 @@
 - [第三十四批精读 · 第 115–117 章](batches/batch-034.md)
 - [第三十五批精读 · 第 118–119 章](batches/batch-035.md)
 - [第三十六批精读 · 第 120–122 章](batches/batch-036.md)
+- [第三十七批精读 · 第 123–125 章](batches/batch-037.md)
 - [第七阶段收束复核](reviews/stage-07-review.md)
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到门内大比初试结束，海神庙出现来意未明的白袍客。全书总纲随连续精读更新。
+已读到玉帝问策与朝议、灵娥显露修为，以及秦完提议访阵、众客随行。全书总纲随连续精读更新。
