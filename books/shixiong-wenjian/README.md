@@ -12,6 +12,7 @@
 - [导演第五阶段 · 道藏入殿与来势暗转](volumes/stage-05.md)
 - [导演第六阶段 · 战后归位与南海因果](volumes/stage-06.md)
 - [导演第七阶段 · 小琼峰旧信与临东探访](volumes/stage-07.md)
+- [导演第八阶段 · 门内大比开场](volumes/stage-08.md)
 - [首批精读 · 第 1–5 章](batches/batch-001.md)
 - [第二批精读 · 第 6–10 章](batches/batch-002.md)
 - [第三批精读 · 第 11–15 章](batches/batch-003.md)
@@ -46,8 +47,9 @@
 - [第三十二批精读 · 第 112–113 章](batches/batch-032.md)
 - [第三十三批精读 · 第 114 章](batches/batch-033.md)
 - [第三十四批精读 · 第 115–117 章](batches/batch-034.md)
+- [第三十五批精读 · 第 118–119 章](batches/batch-035.md)
 - [第七阶段收束复核](reviews/stage-07-review.md)
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到蒯思旧案收束、门内大比筹备和小琼峰师徒的新心事。全书总纲随连续精读更新。
+已读到雄心丹带来的门内人情变化，门内大比开幕，敖乙到场。全书总纲随连续精读更新。
