@@ -16,6 +16,7 @@
 - [导演第九阶段 · 天庭传讯与齐源新计](volumes/stage-09.md)
 - [导演第十阶段 · 南海预警与龙族危局](volumes/stage-10.md)
 - [导演第十一阶段 · 江林儿归山](volumes/stage-11.md)
+- [导演第十二阶段 · 赵公明来访与海神教周旋](volumes/stage-12.md)
 - [首批精读 · 第 1–5 章](batches/batch-001.md)
 - [第二批精读 · 第 6–10 章](batches/batch-002.md)
 - [第三批精读 · 第 11–15 章](batches/batch-003.md)
@@ -63,6 +64,7 @@
 - [第四十五批精读 · 第 140–141 章](batches/batch-045.md)
 - [第四十六批精读 · 第 142–144 章](batches/batch-046.md)
 - [第四十七批精读 · 第 145–146 章](batches/batch-047.md)
+- [第四十八批精读 · 第 147–149 章](batches/batch-048.md)
 - [第十一阶段收束复核](reviews/stage-11-review.md)
 - [第十阶段收束复核](reviews/stage-10-review.md)
 - [第九阶段收束复核](reviews/stage-09-review.md)
@@ -71,4 +73,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到江林儿离山寻徒、忘情应承照看小琼一脉，以及敖乙在东海门户送信。全书总纲随连续精读更新。
+已读到赵公明来访、海神纸身自毁，以及西方来客在庙院立誓。全书总纲随连续精读更新。
