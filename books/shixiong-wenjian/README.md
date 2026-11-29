@@ -75,6 +75,7 @@
 - [第五十四批精读 · 第 159–160 章](batches/batch-054.md)
 - [第五十五批精读 · 第 161 章](batches/batch-055.md)
 - [第五十六批精读 · 第 162–164 章](batches/batch-056.md)
+- [第五十七批精读 · 第 165–166 章](batches/batch-057.md)
 - [第十三阶段收束复核](reviews/stage-13-review.md)
 - [第十二阶段收束复核](reviews/stage-12-review.md)
 - [第十一阶段收束复核](reviews/stage-11-review.md)
@@ -85,4 +86,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到长寿安排图内扬名、玄都说明来意后离场，以及有琴玄雅偶得顿悟。全书总纲随连续精读更新。
+已读到有琴玄雅渡劫飞升、度仙门回应鸟笼求问，以及宝图竞试结束。全书总纲随连续精读更新。
