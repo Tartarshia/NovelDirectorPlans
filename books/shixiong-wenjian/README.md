@@ -73,6 +73,7 @@
 - [第五十二批精读 · 第 155–156 章](batches/batch-052.md)
 - [第五十三批精读 · 第 157–158 章](batches/batch-053.md)
 - [第五十四批精读 · 第 159–160 章](batches/batch-054.md)
+- [第五十五批精读 · 第 161 章](batches/batch-055.md)
 - [第十三阶段收束复核](reviews/stage-13-review.md)
 - [第十二阶段收束复核](reviews/stage-12-review.md)
 - [第十一阶段收束复核](reviews/stage-11-review.md)
@@ -83,4 +84,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到熊伶俐改入度仙门、两教来客现身，以及赤精子等取传信玉符。全书总纲随连续精读更新。
+已读到三教源流大会开幕、诸仙追叙道源，以及长寿和熊伶俐入图。全书总纲随连续精读更新。
