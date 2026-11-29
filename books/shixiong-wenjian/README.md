@@ -18,6 +18,7 @@
 - [导演第十一阶段 · 江林儿归山](volumes/stage-11.md)
 - [导演第十二阶段 · 赵公明来访与海神教周旋](volumes/stage-12.md)
 - [导演第十三阶段 · 三教源流大会筹备](volumes/stage-13.md)
+- [导演第十四阶段 · 三教源流大会](volumes/stage-14.md)
 - [首批精读 · 第 1–5 章](batches/batch-001.md)
 - [第二批精读 · 第 6–10 章](batches/batch-002.md)
 - [第三批精读 · 第 11–15 章](batches/batch-003.md)
@@ -71,6 +72,7 @@
 - [第五十一批精读 · 第 153–154 章](batches/batch-051.md)
 - [第五十二批精读 · 第 155–156 章](batches/batch-052.md)
 - [第五十三批精读 · 第 157–158 章](batches/batch-053.md)
+- [第五十四批精读 · 第 159–160 章](batches/batch-054.md)
 - [第十三阶段收束复核](reviews/stage-13-review.md)
 - [第十二阶段收束复核](reviews/stage-12-review.md)
 - [第十一阶段收束复核](reviews/stage-11-review.md)
@@ -81,4 +83,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到长庚首奏递达、度仙门到会场，以及熊伶俐认出长寿。全书总纲随连续精读更新。
+已读到熊伶俐改入度仙门、两教来客现身，以及赤精子等取传信玉符。全书总纲随连续精读更新。
