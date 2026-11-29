@@ -45,7 +45,9 @@
 - [第三十一批精读 · 第 109–111 章](batches/batch-031.md)
 - [第三十二批精读 · 第 112–113 章](batches/batch-032.md)
 - [第三十三批精读 · 第 114 章](batches/batch-033.md)
+- [第三十四批精读 · 第 115–117 章](batches/batch-034.md)
+- [第七阶段收束复核](reviews/stage-07-review.md)
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到皖江雨旧事、蒯思身份和门内大比提前的消息。全书总纲随连续精读更新。
+已读到蒯思旧案收束、门内大比筹备和小琼峰师徒的新心事。全书总纲随连续精读更新。
