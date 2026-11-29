@@ -13,6 +13,7 @@
 - [导演第六阶段 · 战后归位与南海因果](volumes/stage-06.md)
 - [导演第七阶段 · 小琼峰旧信与临东探访](volumes/stage-07.md)
 - [导演第八阶段 · 门内大比开场](volumes/stage-08.md)
+- [导演第九阶段 · 天庭传讯与齐源新计](volumes/stage-09.md)
 - [首批精读 · 第 1–5 章](batches/batch-001.md)
 - [第二批精读 · 第 6–10 章](batches/batch-002.md)
 - [第三批精读 · 第 11–15 章](batches/batch-003.md)
@@ -51,9 +52,10 @@
 - [第三十六批精读 · 第 120–122 章](batches/batch-036.md)
 - [第三十七批精读 · 第 123–125 章](batches/batch-037.md)
 - [第三十八批精读 · 第 126–127 章](batches/batch-038.md)
+- [第三十九批精读 · 第 128–130 章](batches/batch-039.md)
 - [第八阶段收束复核](reviews/stage-08-review.md)
 - [第七阶段收束复核](reviews/stage-07-review.md)
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到秦完观阵、大比名次落定和东木公再次到访海神庙。全书总纲随连续精读更新。
+已读到东木公传达招安进展、小琼峰修整，以及长寿给齐源备下香囊。全书总纲随连续精读更新。
