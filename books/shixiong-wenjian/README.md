@@ -21,6 +21,7 @@
 - [导演第十四阶段 · 三教源流大会](volumes/stage-14.md)
 - [导演第十五阶段 · 海神庙来访与新试演](volumes/stage-15.md)
 - [导演第十六阶段 · 归舟与三仙岛](volumes/stage-16.md)
+- [导演第十七阶段 · 豆兵改造与龙族应变](volumes/stage-17.md)
 - [首批精读 · 第 1–5 章](batches/batch-001.md)
 - [第二批精读 · 第 6–10 章](batches/batch-002.md)
 - [第三批精读 · 第 11–15 章](batches/batch-003.md)
@@ -86,6 +87,7 @@
 - [第六十三批精读 · 第 181–184 章](batches/batch-063.md)
 - [第六十四批精读 · 第 185–188 章](batches/batch-064.md)
 - [第六十五批精读 · 第 189–190 章](batches/batch-065.md)
+- [第六十六批精读 · 第 191–192 章](batches/batch-066.md)
 - [第十六阶段收束复核](reviews/stage-16-review.md)
 - [第十五阶段收束复核](reviews/stage-15-review.md)
 - [第十四阶段收束复核](reviews/stage-14-review.md)
@@ -99,4 +101,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到云霄送画后告辞、有琴玄雅问明旧援并守密，以及小琼峰扩养和长寿盘点金仙劫准备。全书总纲随连续精读更新。
+已读到文净竹签示警、敖乙与长寿商定应对，以及小琼峰豆兵改造试演。全书总纲随连续精读更新。
