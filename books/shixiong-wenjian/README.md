@@ -14,6 +14,7 @@
 - [导演第七阶段 · 小琼峰旧信与临东探访](volumes/stage-07.md)
 - [导演第八阶段 · 门内大比开场](volumes/stage-08.md)
 - [导演第九阶段 · 天庭传讯与齐源新计](volumes/stage-09.md)
+- [导演第十阶段 · 南海预警与龙族危局](volumes/stage-10.md)
 - [首批精读 · 第 1–5 章](batches/batch-001.md)
 - [第二批精读 · 第 6–10 章](batches/batch-002.md)
 - [第三批精读 · 第 11–15 章](batches/batch-003.md)
@@ -55,10 +56,11 @@
 - [第三十九批精读 · 第 128–130 章](batches/batch-039.md)
 - [第四十批精读 · 第 131–132 章](batches/batch-040.md)
 - [第四十一批精读 · 第 133 章](batches/batch-041.md)
+- [第四十二批精读 · 第 134–135 章](batches/batch-042.md)
 - [第九阶段收束复核](reviews/stage-09-review.md)
 - [第八阶段收束复核](reviews/stage-08-review.md)
 - [第七阶段收束复核](reviews/stage-07-review.md)
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到柳飞仙案揭底、门风整顿收束，以及文净奉命对西、南海龙宫施压。全书总纲随连续精读更新。
+已读到长寿预警南海、托梦敖乙，以及文净在隐谷部署。全书总纲随连续精读更新。
