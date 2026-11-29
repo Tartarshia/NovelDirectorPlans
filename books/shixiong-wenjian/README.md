@@ -19,6 +19,7 @@
 - [导演第十二阶段 · 赵公明来访与海神教周旋](volumes/stage-12.md)
 - [导演第十三阶段 · 三教源流大会筹备](volumes/stage-13.md)
 - [导演第十四阶段 · 三教源流大会](volumes/stage-14.md)
+- [导演第十五阶段 · 海神庙来访与新试演](volumes/stage-15.md)
 - [首批精读 · 第 1–5 章](batches/batch-001.md)
 - [第二批精读 · 第 6–10 章](batches/batch-002.md)
 - [第三批精读 · 第 11–15 章](batches/batch-003.md)
@@ -76,6 +77,8 @@
 - [第五十五批精读 · 第 161 章](batches/batch-055.md)
 - [第五十六批精读 · 第 162–164 章](batches/batch-056.md)
 - [第五十七批精读 · 第 165–166 章](batches/batch-057.md)
+- [第五十八批精读 · 第 167–168 章](batches/batch-058.md)
+- [第十四阶段收束复核](reviews/stage-14-review.md)
 - [第十三阶段收束复核](reviews/stage-13-review.md)
 - [第十二阶段收束复核](reviews/stage-12-review.md)
 - [第十一阶段收束复核](reviews/stage-11-review.md)
@@ -86,4 +89,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到有琴玄雅渡劫飞升、度仙门回应鸟笼求问，以及宝图竞试结束。全书总纲随连续精读更新。
+已读到大会和鸟笼争议收束、赵公明引琼霄见海神，以及兄妹暗追东木公。全书总纲随连续精读更新。
