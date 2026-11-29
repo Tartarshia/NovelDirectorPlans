@@ -69,6 +69,7 @@
 - [第四十九批精读 · 第 150 章](batches/batch-049.md)
 - [第五十批精读 · 第 151–152 章](batches/batch-050.md)
 - [第五十一批精读 · 第 153–154 章](batches/batch-051.md)
+- [第五十二批精读 · 第 155–156 章](batches/batch-052.md)
 - [第十二阶段收束复核](reviews/stage-12-review.md)
 - [第十一阶段收束复核](reviews/stage-11-review.md)
 - [第十阶段收束复核](reviews/stage-10-review.md)
@@ -78,4 +79,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到新版纸道人试访、玄都暗中推动赴会，以及长寿着手领队筹备。全书总纲随连续精读更新。
+已读到度仙门一行登船赴会、敖乙受师命代会，以及长庚拟成首奏。全书总纲随连续精读更新。
