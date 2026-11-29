@@ -78,6 +78,7 @@
 - [第五十六批精读 · 第 162–164 章](batches/batch-056.md)
 - [第五十七批精读 · 第 165–166 章](batches/batch-057.md)
 - [第五十八批精读 · 第 167–168 章](batches/batch-058.md)
+- [第五十九批精读 · 第 169–172 章](batches/batch-059.md)
 - [第十四阶段收束复核](reviews/stage-14-review.md)
 - [第十三阶段收束复核](reviews/stage-13-review.md)
 - [第十二阶段收束复核](reviews/stage-12-review.md)
@@ -89,4 +90,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到大会和鸟笼争议收束、赵公明引琼霄见海神，以及兄妹暗追东木公。全书总纲随连续精读更新。
+已读到东木公宣旨、玄都召长寿赴鲛人城，以及长寿借名护敖乙、斩伪金仙。全书总纲随连续精读更新。
