@@ -53,9 +53,10 @@
 - [第三十七批精读 · 第 123–125 章](batches/batch-037.md)
 - [第三十八批精读 · 第 126–127 章](batches/batch-038.md)
 - [第三十九批精读 · 第 128–130 章](batches/batch-039.md)
+- [第四十批精读 · 第 131–132 章](batches/batch-040.md)
 - [第八阶段收束复核](reviews/stage-08-review.md)
 - [第七阶段收束复核](reviews/stage-07-review.md)
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到东木公传达招安进展、小琼峰修整，以及长寿给齐源备下香囊。全书总纲随连续精读更新。
+已读到齐源的临海镇遭遇、灵兽圈完工，以及丹鼎峰查出疑似仿制的雄心丹。全书总纲随连续精读更新。
