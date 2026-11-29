@@ -22,6 +22,7 @@
 - [导演第十五阶段 · 海神庙来访与新试演](volumes/stage-15.md)
 - [导演第十六阶段 · 归舟与三仙岛](volumes/stage-16.md)
 - [导演第十七阶段 · 豆兵改造与龙族应变](volumes/stage-17.md)
+- [导演第十八阶段 · 东海大婚前的部署](volumes/stage-18.md)
 - [首批精读 · 第 1–5 章](batches/batch-001.md)
 - [第二批精读 · 第 6–10 章](batches/batch-002.md)
 - [第三批精读 · 第 11–15 章](batches/batch-003.md)
@@ -93,6 +94,7 @@
 - [第六十九批精读 · 第 200–202 章](batches/batch-069.md)
 - [第七十批精读 · 第 203–205 章](batches/batch-070.md)
 - [第七十一批精读 · 第 206–207 章](batches/batch-071.md)
+- [第七十二批精读 · 第 208–209 章](batches/batch-072.md)
 - [第十七阶段收束复核](reviews/stage-17-review.md)
 - [第十六阶段收束复核](reviews/stage-16-review.md)
 - [第十五阶段收束复核](reviews/stage-15-review.md)
@@ -107,4 +109,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到黄龙、赵公明在隐阵收事，并于安水立下保密相召之约。全书总纲随连续精读更新。
+已读到万林筠协作研发、婚前布置基本就位，以及长寿收到东行三万里之召。全书总纲随连续精读更新。
