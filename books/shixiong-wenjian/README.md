@@ -20,6 +20,7 @@
 - [导演第十三阶段 · 三教源流大会筹备](volumes/stage-13.md)
 - [导演第十四阶段 · 三教源流大会](volumes/stage-14.md)
 - [导演第十五阶段 · 海神庙来访与新试演](volumes/stage-15.md)
+- [导演第十六阶段 · 归舟与三仙岛](volumes/stage-16.md)
 - [首批精读 · 第 1–5 章](batches/batch-001.md)
 - [第二批精读 · 第 6–10 章](batches/batch-002.md)
 - [第三批精读 · 第 11–15 章](batches/batch-003.md)
@@ -82,6 +83,7 @@
 - [第六十批精读 · 第 173–174 章](batches/batch-060.md)
 - [第六十一批精读 · 第 175–177 章](batches/batch-061.md)
 - [第六十二批精读 · 第 178–180 章](batches/batch-062.md)
+- [第六十三批精读 · 第 181–184 章](batches/batch-063.md)
 - [第十五阶段收束复核](reviews/stage-15-review.md)
 - [第十四阶段收束复核](reviews/stage-14-review.md)
 - [第十三阶段收束复核](reviews/stage-13-review.md)
@@ -94,4 +96,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到文净立下第二誓、月老赴贺获准，以及三教源流大会正式落幕、度仙门归船。全书总纲随连续精读更新。
+已读到长寿借海神纸身访三仙岛、云霄约束兄妹，以及长寿回归舟查看灵娥修行。全书总纲随连续精读更新。
