@@ -70,6 +70,8 @@
 - [第五十批精读 · 第 151–152 章](batches/batch-050.md)
 - [第五十一批精读 · 第 153–154 章](batches/batch-051.md)
 - [第五十二批精读 · 第 155–156 章](batches/batch-052.md)
+- [第五十三批精读 · 第 157–158 章](batches/batch-053.md)
+- [第十三阶段收束复核](reviews/stage-13-review.md)
 - [第十二阶段收束复核](reviews/stage-12-review.md)
 - [第十一阶段收束复核](reviews/stage-11-review.md)
 - [第十阶段收束复核](reviews/stage-10-review.md)
@@ -79,4 +81,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到度仙门一行登船赴会、敖乙受师命代会，以及长庚拟成首奏。全书总纲随连续精读更新。
+已读到长庚首奏递达、度仙门到会场，以及熊伶俐认出长寿。全书总纲随连续精读更新。
