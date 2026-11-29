@@ -88,6 +88,7 @@
 - [第六十四批精读 · 第 185–188 章](batches/batch-064.md)
 - [第六十五批精读 · 第 189–190 章](batches/batch-065.md)
 - [第六十六批精读 · 第 191–192 章](batches/batch-066.md)
+- [第六十七批精读 · 第 193–196 章](batches/batch-067.md)
 - [第十六阶段收束复核](reviews/stage-16-review.md)
 - [第十五阶段收束复核](reviews/stage-15-review.md)
 - [第十四阶段收束复核](reviews/stage-14-review.md)
@@ -101,4 +102,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到文净竹签示警、敖乙与长寿商定应对，以及小琼峰豆兵改造试演。全书总纲随连续精读更新。
+已读到敖乙和姜思儿完成访峰、月老退回前世泪、安水城血剑斩龙后的取证与送别。全书总纲随连续精读更新。
