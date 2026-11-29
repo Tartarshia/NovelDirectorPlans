@@ -92,6 +92,8 @@
 - [第六十八批精读 · 第 197–199 章](batches/batch-068.md)
 - [第六十九批精读 · 第 200–202 章](batches/batch-069.md)
 - [第七十批精读 · 第 203–205 章](batches/batch-070.md)
+- [第七十一批精读 · 第 206–207 章](batches/batch-071.md)
+- [第十七阶段收束复核](reviews/stage-17-review.md)
 - [第十六阶段收束复核](reviews/stage-16-review.md)
 - [第十五阶段收束复核](reviews/stage-15-review.md)
 - [第十四阶段收束复核](reviews/stage-14-review.md)
@@ -105,4 +107,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到婚期密奏获玉帝阅览、江林儿和忘情画会，以及黄龙受赵公明指点去寻海神。全书总纲随连续精读更新。
+已读到黄龙、赵公明在隐阵收事，并于安水立下保密相召之约。全书总纲随连续精读更新。
