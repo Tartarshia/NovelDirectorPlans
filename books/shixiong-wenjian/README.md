@@ -54,9 +54,11 @@
 - [第三十八批精读 · 第 126–127 章](batches/batch-038.md)
 - [第三十九批精读 · 第 128–130 章](batches/batch-039.md)
 - [第四十批精读 · 第 131–132 章](batches/batch-040.md)
+- [第四十一批精读 · 第 133 章](batches/batch-041.md)
+- [第九阶段收束复核](reviews/stage-09-review.md)
 - [第八阶段收束复核](reviews/stage-08-review.md)
 - [第七阶段收束复核](reviews/stage-07-review.md)
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到齐源的临海镇遭遇、灵兽圈完工，以及丹鼎峰查出疑似仿制的雄心丹。全书总纲随连续精读更新。
+已读到柳飞仙案揭底、门风整顿收束，以及文净奉命对西、南海龙宫施压。全书总纲随连续精读更新。
