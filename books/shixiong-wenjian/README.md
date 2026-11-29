@@ -62,6 +62,8 @@
 - [第四十四批精读 · 第 138–139 章](batches/batch-044.md)
 - [第四十五批精读 · 第 140–141 章](batches/batch-045.md)
 - [第四十六批精读 · 第 142–144 章](batches/batch-046.md)
+- [第四十七批精读 · 第 145–146 章](batches/batch-047.md)
+- [第十一阶段收束复核](reviews/stage-11-review.md)
 - [第十阶段收束复核](reviews/stage-10-review.md)
 - [第九阶段收束复核](reviews/stage-09-review.md)
 - [第八阶段收束复核](reviews/stage-08-review.md)
@@ -69,4 +71,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到江林儿回山、向仙霖峰讨说法，并从长寿处私下得知皖江雨死讯。全书总纲随连续精读更新。
+已读到江林儿离山寻徒、忘情应承照看小琼一脉，以及敖乙在东海门户送信。全书总纲随连续精读更新。
