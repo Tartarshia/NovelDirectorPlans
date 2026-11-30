@@ -123,6 +123,7 @@
 - [第九十四批精读 · 第 248–249 章](batches/batch-094.md)
 - [第九十五批精读 · 第 250 章](batches/batch-095.md)
 - [第九十六批精读 · 第 251–252 章](batches/batch-096.md)
+- [第九十七批精读 · 第 253–254 章](batches/batch-097.md)
 - [第二十一阶段收束复核](reviews/stage-21-review.md)
 - [第二十阶段收束复核](reviews/stage-20-review.md)
 - [第十九阶段收束复核](reviews/stage-19-review.md)
