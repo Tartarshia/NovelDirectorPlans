@@ -113,6 +113,7 @@
 - [第八十六批精读 · 第 233–234 章](batches/batch-086.md)
 - [第八十七批精读 · 第 235–236 章](batches/batch-087.md)
 - [第八十八批精读 · 第 237–238 章](batches/batch-088.md)
+- [第八十九批精读 · 第 239–240 章](batches/batch-089.md)
 - [第十九阶段收束复核](reviews/stage-19-review.md)
 - [第十八阶段收束复核](reviews/stage-18-review.md)
 - [第十七阶段收束复核](reviews/stage-17-review.md)
