@@ -156,6 +156,7 @@
 - [第一百二十六批精读 · 第 306–307 章](batches/batch-126.md)
 - [第一百二十七批精读 · 第 308–310 章](batches/batch-127.md)
 - [第一百二十八批精读 · 第 311–313 章](batches/batch-128.md)
+- [第一百二十九批精读 · 第 314–316 章](batches/batch-129.md)
 - [第二十七阶段收束复核](reviews/stage-27-review.md)
 - [第二十六阶段收束复核](reviews/stage-26-review.md)
 - [第二十五阶段收束复核](reviews/stage-25-review.md)
