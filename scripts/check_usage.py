@@ -1,6 +1,6 @@
 """Read the signed-in Codex five-hour quota without starting a model turn.
 
-Exit codes: 0 = continue, 2 = pause (remaining < 15%), 3 = unknown.
+Exit codes: 0 = continue, 2 = pause (remaining < 15% during New York work hours), 3 = unknown.
 Account quota receipts belong in the local reading workspace, never this repo.
 Protocol: https://developers.openai.com/codex/app-server/
 """
@@ -15,9 +15,10 @@ import shutil
 import subprocess
 import threading
 import time
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 
-def classify(result):
+def classify(result, checked_at):
     buckets = result.get('rateLimitsByLimitId') or {}
     if 'codex' in buckets:
         buckets = {'codex': buckets['codex']}
@@ -41,7 +42,10 @@ def classify(result):
     if not windows:
         return {'decision': 'unknown', 'reason': 'no_valid_300_minute_quota_returned'}
     remaining = min(w['remaining_percent'] for w in windows)
-    return {'decision': 'pause' if remaining < 15 else 'continue',
+    checked_at_ny = checked_at.astimezone(ZoneInfo('America/New_York'))
+    during_work_hours = checked_at_ny.weekday() < 5 and 9 <= checked_at_ny.hour < 17
+    return {'decision': 'pause' if during_work_hours and remaining < 15 else 'continue',
+            'checked_at_new_york': checked_at_ny.isoformat(),
             'remaining_percent': remaining, 'threshold_percent': 15, 'windows': windows}
 
 
@@ -110,10 +114,15 @@ def main():
     if args.record and args.record.resolve().is_relative_to(Path(__file__).resolve().parents[1]):
         parser.error('Account quota receipts must stay outside the publishing repo')
     try:
-        report = classify(read_limits())
+        limits = read_limits()
+        checked_at = dt.datetime.now(dt.timezone.utc)
+        report = classify(limits, checked_at)
+    except ZoneInfoNotFoundError:
+        report = {'decision': 'unknown', 'reason': 'new_york_timezone_data_unavailable'}
     except (RuntimeError, OSError) as exc:
+        checked_at = dt.datetime.now(dt.timezone.utc)
         report = {'decision': 'unknown', 'reason': str(exc) if isinstance(exc, RuntimeError) else 'local_quota_read_failed'}
-    report['checked_at_utc'] = dt.datetime.now(dt.timezone.utc).isoformat()
+    report['checked_at_utc'] = checked_at.isoformat()
     report['source'] = 'codex_app_server_account_rateLimits_read'
     if args.record:
         args.record.parent.mkdir(parents=True, exist_ok=True)
