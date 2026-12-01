@@ -173,6 +173,7 @@
 - [第一百四十三批精读 · 第 342 章](batches/batch-143.md)
 - [第一百四十四批精读 · 第 343–344 章](batches/batch-144.md)
 - [第一百四十五批精读 · 第 345 章](batches/batch-145.md)
+- [第一百四十六批精读 · 第 346 章](batches/batch-146.md)
 - [第三十二阶段收束复核](reviews/stage-32-review.md)
 - [第三十一阶段收束复核](reviews/stage-31-review.md)
 - [第三十阶段收束复核](reviews/stage-30-review.md)
