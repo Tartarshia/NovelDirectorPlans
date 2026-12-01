@@ -143,6 +143,7 @@
 - [第一百一十三批精读 · 第 283–284 章](batches/batch-113.md)
 - [第一百一十四批精读 · 第 285–286 章](batches/batch-114.md)
 - [第一百一十五批精读 · 第 287–288 章](batches/batch-115.md)
+- [第一百一十六批精读 · 第 289–290 章](batches/batch-116.md)
 - [第二十五阶段收束复核](reviews/stage-25-review.md)
 - [第二十四阶段收束复核](reviews/stage-24-review.md)
 - [第二十三阶段收束复核](reviews/stage-23-review.md)
