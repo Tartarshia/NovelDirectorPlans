@@ -175,6 +175,7 @@
 - [第一百四十五批精读 · 第 345 章](batches/batch-145.md)
 - [第一百四十六批精读 · 第 346 章](batches/batch-146.md)
 - [第一百四十七批精读 · 第 347–348 章](batches/batch-147.md)
+- [第 148 批 · 天帝正德碑溯源、三教抵灵山与摄魂替责](batches/batch-148.md)
 - [第三十二阶段收束复核](reviews/stage-32-review.md)
 - [第三十一阶段收束复核](reviews/stage-31-review.md)
 - [第三十阶段收束复核](reviews/stage-30-review.md)
