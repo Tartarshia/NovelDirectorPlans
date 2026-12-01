@@ -166,6 +166,8 @@
 - [第一百三十六批精读 · 第 328–329 章](batches/batch-136.md)
 - [第一百三十七批精读 · 第 330–331 章](batches/batch-137.md)
 - [第一百三十八批精读 · 第 332–333 章](batches/batch-138.md)
+- [第一百三十九批精读 · 第 334–335 章](batches/batch-139.md)
+- [第三十一阶段收束复核](reviews/stage-31-review.md)
 - [第三十阶段收束复核](reviews/stage-30-review.md)
 - [第二十九阶段收束复核](reviews/stage-29-review.md)
 - [第二十八阶段收束复核](reviews/stage-28-review.md)
