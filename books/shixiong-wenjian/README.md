@@ -151,6 +151,7 @@
 - [第一百二十一批精读 · 第 299–300 章](batches/batch-121.md)
 - [第一百二十二批精读 · 第 301–302 章](batches/batch-122.md)
 - [第一百二十三批精读 · 第 303 章](batches/batch-123.md)
+- [第一百二十四批精读 · 第 304 章](batches/batch-124.md)
 - [第二十七阶段收束复核](reviews/stage-27-review.md)
 - [第二十六阶段收束复核](reviews/stage-26-review.md)
 - [第二十五阶段收束复核](reviews/stage-25-review.md)
