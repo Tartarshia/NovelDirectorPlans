@@ -184,6 +184,8 @@
 - [第 154 批 · 柯乐儿诱援、夺剑与水幡救灵](batches/batch-154.md)
 - [第 155 批 · 北洲验剑、归峰休养与圣母宫来使](batches/batch-155.md)
 - [第 156 批 · 圣母宫赴召与女娲三问](batches/batch-156.md)
+- [第 157 批 · 池楼后证、返峰定道与迁峰改案](batches/batch-157.md)
+- [第三十六阶段收束复核](reviews/stage-36-review.md)
 - [第三十五阶段收束复核](reviews/stage-35-review.md)
 - [第三十四阶段收束复核](reviews/stage-34-review.md)
 - [第三十三阶段收束复核](reviews/stage-33-review.md)
