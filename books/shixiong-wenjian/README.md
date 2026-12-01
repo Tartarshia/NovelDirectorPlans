@@ -135,6 +135,7 @@
 - [第一百零五批精读 · 第 267–268 章](batches/batch-105.md)
 - [第一百零六批精读 · 第 269–270 章](batches/batch-106.md)
 - [第一百零七批精读 · 第 271–272 章](batches/batch-107.md)
+- [第一百零八批精读 · 第 273–274 章](batches/batch-108.md)
 - [第二十三阶段收束复核](reviews/stage-23-review.md)
 - [第二十二阶段收束复核](reviews/stage-22-review.md)
 - [第二十一阶段收束复核](reviews/stage-21-review.md)
