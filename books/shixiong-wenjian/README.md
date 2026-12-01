@@ -131,6 +131,7 @@
 - [第一百零一批精读 · 第 260–261 章](batches/batch-101.md)
 - [第一百零二批精读 · 第 262–263 章](batches/batch-102.md)
 - [第一百零三批精读 · 第 264 章](batches/batch-103.md)
+- [第一百零四批精读 · 第 265–266 章](batches/batch-104.md)
 - [第二十三阶段收束复核](reviews/stage-23-review.md)
 - [第二十二阶段收束复核](reviews/stage-22-review.md)
 - [第二十一阶段收束复核](reviews/stage-21-review.md)
