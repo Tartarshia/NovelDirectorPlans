@@ -180,6 +180,7 @@
 - [第 150 批 · 罗浮洞散场、洪林国斩妖与孔宣现身](batches/batch-150.md)
 - [第 151 批 · 悬崖问答与地府随员议定](batches/batch-151.md)
 - [第 152 批 · 龙吉拜师、酆都查册与北洲续查](batches/batch-152.md)
+- [第 153 批 · 北洲追因、地脉潜查与潭底青剑](batches/batch-153.md)
 - [第三十四阶段收束复核](reviews/stage-34-review.md)
 - [第三十三阶段收束复核](reviews/stage-33-review.md)
 - [第三十二阶段收束复核](reviews/stage-32-review.md)
