@@ -193,6 +193,7 @@
 - [第 163 批 · 度仙反制、灵山收印与战后归峰](batches/batch-163.md)
 - [第 164 批 · 雨诗自陈、青丘兰儿与红绳后证](batches/batch-164.md)
 - [第 165 批 · 兰儿以友相交，玉帝神魂赴酆都](batches/batch-165.md)
+- [第 166 批 · 阎君代请、帝后分魂与雷罚](batches/batch-166.md)
 - [第三十九阶段收束复核](reviews/stage-39-review.md)
 - [第三十八阶段收束复核](reviews/stage-38-review.md)
 - [第三十七阶段收束复核](reviews/stage-37-review.md)
