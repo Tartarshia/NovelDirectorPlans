@@ -242,6 +242,7 @@
 - [第 212 批 · 英勇将实授、临天殿定人和天涯初访](batches/batch-212.md)
 - [第 213 批 · 吕岳交心、阁议回信与帝密令](batches/batch-213.md)
 - [第 214 批 · 天涯解围、灵娥入议与赴幽冥](batches/batch-214.md)
+- [第 230 批 · 金鹏入职与第五十四阶段收束](batches/batch-230.md)
 - [第 229 批 · 金鹏闯门、广寒拘捕与四重天困阵](batches/batch-229.md)
 - [第 228 批 · 玉虚定盟主、乾元话旧与金鹏宣战](batches/batch-228.md)
 - [第 227 批 · 广寒取气、昆仑赴会与师徒误会](batches/batch-227.md)
@@ -257,6 +258,7 @@
 - [第 217 批 · 血海召援与轮回盘藏兵](batches/batch-217.md)
 - [第 216 批 · 秦广王劝诫、临天殿纠偏与血海异动](batches/batch-216.md)
 - [第 215 批 · 巫族陪练、阴司归天与功德待付](batches/batch-215.md)
+- [第五十四阶段收束复核](reviews/stage-54-review.md)
 - [第五十三阶段收束复核](reviews/stage-53-review.md)
 - [第五十二阶段收束复核](reviews/stage-52-review.md)
 - [第五十一阶段收束复核](reviews/stage-51-review.md)
@@ -307,4 +309,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已精读到第 490 章。金鹏实闯南天门，在广寒被姮娥制伏后移交四重天，当前困在连环阵中。
+已精读到第 491 章。金鹏从连环阵走出，已宣誓入天庭、戴老君炼的脚环。
