@@ -207,6 +207,7 @@
 - [第 177 批 · 玄功授卷、归山落泪与檄追陆压](batches/batch-177.md)
 - [第 178 批 · 金鳌递讯、铁扇离殿与长寿试无为](batches/batch-178.md)
 - [第 179 批 · 白泽拒援、陆压聚兵与通明共议](batches/batch-179.md)
+- [第 180 批 · 北洲半年、玄雅受丹与上古魔兵](batches/batch-180.md)
 - [第四十二阶段收束复核](reviews/stage-42-review.md)
 - [第四十一阶段收束复核](reviews/stage-41-review.md)
 - [第四十阶段收束复核](reviews/stage-40-review.md)
