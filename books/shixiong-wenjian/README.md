@@ -242,6 +242,7 @@
 - [第 212 批 · 英勇将实授、临天殿定人和天涯初访](batches/batch-212.md)
 - [第 213 批 · 吕岳交心、阁议回信与帝密令](batches/batch-213.md)
 - [第 214 批 · 天涯解围、灵娥入议与赴幽冥](batches/batch-214.md)
+- [第 216 批 · 秦广王劝诫、临天殿纠偏与血海异动](batches/batch-216.md)
 - [第 215 批 · 巫族陪练、阴司归天与功德待付](batches/batch-215.md)
 - [第五十二阶段收束复核](reviews/stage-52-review.md)
 - [第五十一阶段收束复核](reviews/stage-51-review.md)
@@ -292,4 +293,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已读到玄都携长寿本体隐入龙宫、月老到门前贺喜，以及玉帝化身在礼队中。全书总纲随连续精读更新。
+已精读到第 468 章。阴司归天后，临天殿选出圣女并商议纠偏。幽冥试胆殿首次试用，长寿感应血海异动。
