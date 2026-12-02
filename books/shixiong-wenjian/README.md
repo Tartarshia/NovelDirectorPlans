@@ -259,6 +259,7 @@
 - [第 250 批 · 殿上止争与秦天柱散身](batches/batch-250.md)
 - [第 251 批 · 太白实封、分宴与老君赴席](batches/batch-251.md)
 - [第 252 批 · 瑶池敬酒、诸方献礼与后台候舞](batches/batch-252.md)
+- [第 253 批 · 龙吉拜师、散宴与第五十七阶段收束](batches/batch-253.md)
 - [第 235 批 · 血海会军、魏深末领军与阐截来信](batches/batch-235.md)
 - [第 234 批 · 准提登天、红莲转案与第五十五阶段收束](batches/batch-234.md)
 - [第 233 批 · 仙盟散后、万林筠赴劫与西天门来客](batches/batch-233.md)
@@ -282,6 +283,7 @@
 - [第 215 批 · 巫族陪练、阴司归天与功德待付](batches/batch-215.md)
 - [第五十五阶段收束复核](reviews/stage-55-review.md)
 - [第五十六阶段收束复核](reviews/stage-56-review.md)
+- [第五十七阶段收束复核](reviews/stage-57-review.md)
 - [第五十四阶段收束复核](reviews/stage-54-review.md)
 - [第五十三阶段收束复核](reviews/stage-53-review.md)
 - [第五十二阶段收束复核](reviews/stage-52-review.md)
@@ -333,4 +335,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已精读到第 526 章。西方来使已诵贺词，长寿在瑶池敬酒并收礼。木公去请姮娥，灵珠子与玉兔尚在候舞。
+已精读到第 527 章。龙吉正式拜入长寿门下；太白庆典结束三日，玄雅来殿告志，魏深末刚抵。
