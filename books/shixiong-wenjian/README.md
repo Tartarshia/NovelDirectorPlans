@@ -205,6 +205,7 @@
 - [第 175 批 · 星骸问后土与三教会合](batches/batch-175.md)
 - [第 176 批 · 黑布宝珠、三刻齐诵与后土归位](batches/batch-176.md)
 - [第 177 批 · 玄功授卷、归山落泪与檄追陆压](batches/batch-177.md)
+- [第 178 批 · 金鳌递讯、铁扇离殿与长寿试无为](batches/batch-178.md)
 - [第四十二阶段收束复核](reviews/stage-42-review.md)
 - [第四十一阶段收束复核](reviews/stage-41-review.md)
 - [第四十阶段收束复核](reviews/stage-40-review.md)
