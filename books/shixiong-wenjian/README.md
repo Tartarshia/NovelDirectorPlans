@@ -199,6 +199,7 @@
 - [第 169 批 · 俘虏归队与水神两相同场](batches/batch-169.md)
 - [第 170 批 · 焚空卷、孔宣刷宝与公明定场](batches/batch-170.md)
 - [第 171 批 · 燃灯回山与简狄应契](batches/batch-171.md)
+- [第 172 批 · 酒楼私议、太清答问与送魂入狱](batches/batch-172.md)
 - [第四十一阶段收束复核](reviews/stage-41-review.md)
 - [第四十阶段收束复核](reviews/stage-40-review.md)
 - [第三十九阶段收束复核](reviews/stage-39-review.md)
