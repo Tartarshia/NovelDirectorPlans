@@ -217,6 +217,7 @@
 - [第 187 批 · 北洲收殓、还塔尺与萧云登门](batches/batch-187.md)
 - [第 188 批 · 萧云入峰、茶席助阵与灵湖交心](batches/batch-188.md)
 - [第 189 批 · 十指定约与诛仙四剑图](batches/batch-189.md)
+- [第 190 批 · 客卿筹议、十年到期与灵娥下山](batches/batch-190.md)
 - [第四十四阶段收束复核](reviews/stage-44-review.md)
 - [第四十三阶段收束复核](reviews/stage-43-review.md)
 - [第四十二阶段收束复核](reviews/stage-42-review.md)
