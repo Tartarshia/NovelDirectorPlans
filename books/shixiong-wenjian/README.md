@@ -220,6 +220,7 @@
 - [第 190 批 · 客卿筹议、十年到期与灵娥下山](batches/batch-190.md)
 - [第 191 批 · 陈塘役毕与荒岛留影](batches/batch-191.md)
 - [第 192 批 · 玄都赴城、增派护卫与历劫红绳](batches/batch-192.md)
+- [第 193 批 · 历劫走访、书院造势与帝后再会](batches/batch-193.md)
 - [第四十五阶段收束复核](reviews/stage-45-review.md)
 - [第四十四阶段收束复核](reviews/stage-44-review.md)
 - [第四十三阶段收束复核](reviews/stage-43-review.md)
