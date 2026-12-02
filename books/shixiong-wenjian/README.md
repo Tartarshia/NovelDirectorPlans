@@ -228,6 +228,7 @@
 - [第 198 批 · 劫运示警、分身查访与东门惊变](batches/batch-198.md)
 - [第 199 批 · 东门遇伏、北洲均衡与收魂](batches/batch-199.md)
 - [第 200 批 · 木公回朝、玉帝归位与紫霄议劫](batches/batch-200.md)
+- [第 201 批 · 轮回祭师、峰中慰问与水神回朝](batches/batch-201.md)
 - [第四十八阶段收束复核](reviews/stage-48-review.md)
 - [第四十七阶段收束复核](reviews/stage-47-review.md)
 - [第四十六阶段收束复核](reviews/stage-46-review.md)
