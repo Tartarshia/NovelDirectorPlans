@@ -234,6 +234,7 @@
 - [第 204 批 · 北洲斩印、战后复命与月宫筹措](batches/batch-204.md)
 - [第 205 批 · 月桂双镜、三千界暗查与云华求情](batches/batch-205.md)
 - [第 206 批 · 姻缘查证、金童说法与杨府惊变](batches/batch-206.md)
+- [第 207 批 · 云华受押、留魂温养与君臣密议](batches/batch-207.md)
 - [第五十阶段收束复核](reviews/stage-50-review.md)
 - [第四十九阶段收束复核](reviews/stage-49-review.md)
 - [第四十八阶段收束复核](reviews/stage-48-review.md)
