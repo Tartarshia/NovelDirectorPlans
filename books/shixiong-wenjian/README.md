@@ -242,6 +242,7 @@
 - [第 212 批 · 英勇将实授、临天殿定人和天涯初访](batches/batch-212.md)
 - [第 213 批 · 吕岳交心、阁议回信与帝密令](batches/batch-213.md)
 - [第 214 批 · 天涯解围、灵娥入议与赴幽冥](batches/batch-214.md)
+- [第 223 批 · 三途河开通、地藏入塔与第五十三阶段收束](batches/batch-223.md)
 - [第 222 批 · 血海夺塔、两圣议价与顶珠异碎](batches/batch-222.md)
 - [第 221 批 · 圣战开场、镜播结束与夺塔号令](batches/batch-221.md)
 - [第 220 批 · 青萍断塔关联与天庭镜播论辩](batches/batch-220.md)
@@ -250,6 +251,7 @@
 - [第 217 批 · 血海召援与轮回盘藏兵](batches/batch-217.md)
 - [第 216 批 · 秦广王劝诫、临天殿纠偏与血海异动](batches/batch-216.md)
 - [第 215 批 · 巫族陪练、阴司归天与功德待付](batches/batch-215.md)
+- [第五十三阶段收束复核](reviews/stage-53-review.md)
 - [第五十二阶段收束复核](reviews/stage-52-review.md)
 - [第五十一阶段收束复核](reviews/stage-51-review.md)
 - [第五十阶段收束复核](reviews/stage-50-review.md)
@@ -299,4 +301,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已精读到第 477 章。接引、元始先后现身，定海珠与青莲旗物归原主。轮回塔待交割时，顶层宝珠异碎。
+已精读到第 478 章。三途河完成改造，地藏入轮回塔补珠，末批血海魂已转生。
