@@ -248,6 +248,7 @@
 - [第 239 批 · 破蜃、救铁扇与废殿合围](batches/batch-239.md)
 - [第 240 批 · 红莲封禁、三清院问策与城角守候](batches/batch-240.md)
 - [第 241 批 · 碧游献莲、换灵炼魂与试运失控](batches/batch-241.md)
+- [第 242 批 · 残莲留教、书生择地与第五十六阶段收束](batches/batch-242.md)
 - [第 235 批 · 血海会军、魏深末领军与阐截来信](batches/batch-235.md)
 - [第 234 批 · 准提登天、红莲转案与第五十五阶段收束](batches/batch-234.md)
 - [第 233 批 · 仙盟散后、万林筠赴劫与西天门来客](batches/batch-233.md)
@@ -270,6 +271,7 @@
 - [第 216 批 · 秦广王劝诫、临天殿纠偏与血海异动](batches/batch-216.md)
 - [第 215 批 · 巫族陪练、阴司归天与功德待付](batches/batch-215.md)
 - [第五十五阶段收束复核](reviews/stage-55-review.md)
+- [第五十六阶段收束复核](reviews/stage-56-review.md)
 - [第五十四阶段收束复核](reviews/stage-54-review.md)
 - [第五十三阶段收束复核](reviews/stage-53-review.md)
 - [第五十二阶段收束复核](reviews/stage-52-review.md)
@@ -321,4 +323,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已精读到第 512 章。红莲送抵碧游，书生融莲后，通天斩出冥河残魂，多宝将其炼化。试镇教运时红浪冲垮峰头。
+已精读到第 513 章。残莲留在截教，书生已与莲分离，正选神职地点；长寿以安水纸身接待玉鼎。
