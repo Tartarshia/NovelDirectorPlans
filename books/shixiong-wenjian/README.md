@@ -242,6 +242,7 @@
 - [第 212 批 · 英勇将实授、临天殿定人和天涯初访](batches/batch-212.md)
 - [第 213 批 · 吕岳交心、阁议回信与帝密令](batches/batch-213.md)
 - [第 214 批 · 天涯解围、灵娥入议与赴幽冥](batches/batch-214.md)
+- [第 234 批 · 准提登天、红莲转案与第五十五阶段收束](batches/batch-234.md)
 - [第 233 批 · 仙盟散后、万林筠赴劫与西天门来客](batches/batch-233.md)
 - [第 232 批 · 实权副盟主、仙凡之辩与大会闭幕](batches/batch-232.md)
 - [第 231 批 · 仙盟开幕、金鹏受职与云台监察](batches/batch-231.md)
@@ -261,6 +262,7 @@
 - [第 217 批 · 血海召援与轮回盘藏兵](batches/batch-217.md)
 - [第 216 批 · 秦广王劝诫、临天殿纠偏与血海异动](batches/batch-216.md)
 - [第 215 批 · 巫族陪练、阴司归天与功德待付](batches/batch-215.md)
+- [第五十五阶段收束复核](reviews/stage-55-review.md)
 - [第五十四阶段收束复核](reviews/stage-54-review.md)
 - [第五十三阶段收束复核](reviews/stage-53-review.md)
 - [第五十二阶段收束复核](reviews/stage-52-review.md)
@@ -312,4 +314,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已精读到第 497 章。万林筠已赴金仙劫场，长寿在小琼峰另受紫雷。西天门守将发现有圣来。
+已精读到第 499 章。万林筠已成金仙，准提登天问通缉，继而以红莲旧迹请天庭出兵。
