@@ -303,6 +303,7 @@
 - [第 294 批 · 六道盘古印记与观想图](batches/batch-294.md)
 - [第 295 批 · 出关、云上交底与鲲鹏召煞](batches/batch-295.md)
 - [第 296 批 · 天乙开商、山顶捕魔与七情幻境](batches/batch-296.md)
+- [第 297 批 · 孔宣获准协守、天魔复验与阶段收束](batches/batch-297.md)
 - [第 235 批 · 血海会军、魏深末领军与阐截来信](batches/batch-235.md)
 - [第 234 批 · 准提登天、红莲转案与第五十五阶段收束](batches/batch-234.md)
 - [第 233 批 · 仙盟散后、万林筠赴劫与西天门来客](batches/batch-233.md)
@@ -334,6 +335,7 @@
 - [第六十二阶段收束复核](reviews/stage-62-review.md)
 - [第六十三阶段收束复核](reviews/stage-63-review.md)
 - [第六十四阶段收束复核](reviews/stage-64-review.md)
+- [第六十五阶段收束复核](reviews/stage-65-review.md)
 - [第五十四阶段收束复核](reviews/stage-54-review.md)
 - [第五十三阶段收束复核](reviews/stage-53-review.md)
 - [第五十二阶段收束复核](reviews/stage-52-review.md)
@@ -385,4 +387,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已精读到第 574 章。天乙立商，龙吉赐人皇印。七情转世身擒住试图侵入酒玖道心的梅雯画，又助长寿施幻。梅雯画身形突变并发愿救同伴。
+已精读到第 575 章。太清赐丹准孔宣协守，交接仍待。小哀复验见梅雯画救同族之志，长寿说将先带她去火云洞。
