@@ -283,6 +283,7 @@
 - [第 274 批 · 仙盟回守、纸身难题与天魔现踪](batches/batch-274.md)
 - [第 275 批 · 识破占躯、分步追问与焚纸](batches/batch-275.md)
 - [第 276 批 · 白泽拟奏、圣母问旧与三步预案](batches/batch-276.md)
+- [第 277 批 · 玄都发讯、两奏实准与三仙岛启程](batches/batch-277.md)
 - [第 235 批 · 血海会军、魏深末领军与阐截来信](batches/batch-235.md)
 - [第 234 批 · 准提登天、红莲转案与第五十五阶段收束](batches/batch-234.md)
 - [第 233 批 · 仙盟散后、万林筠赴劫与西天门来客](batches/batch-233.md)
@@ -310,6 +311,7 @@
 - [第五十八阶段收束复核](reviews/stage-58-review.md)
 - [第五十九阶段收束复核](reviews/stage-59-review.md)
 - [第六十阶段收束复核](reviews/stage-60-review.md)
+- [第六十一阶段收束复核](reviews/stage-61-review.md)
 - [第五十四阶段收束复核](reviews/stage-54-review.md)
 - [第五十三阶段收束复核](reviews/stage-53-review.md)
 - [第五十二阶段收束复核](reviews/stage-52-review.md)
@@ -361,4 +363,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已精读到第 553 章。长寿请白泽拟奏，亲赴圣母宫问鲲鹏与浪的旧事。女娲答了两问，后续处置仍在筹划。
+已精读到第 554 章。两奏获准，谛听、金鹏实查域外天魔；玄都扫敌后向天庭发符。长寿以新纸身作掩护，本体往三仙岛。
