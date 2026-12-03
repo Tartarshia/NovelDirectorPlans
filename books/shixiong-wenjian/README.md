@@ -264,6 +264,7 @@
 - [第 255 批 · 桃林寻扇、文净升位与玄功出关](batches/batch-255.md)
 - [第 256 批 · 神国取证、杨戬试炼与太清召见](batches/batch-256.md)
 - [第 257 批 · 太极图窥圣、紫霄立场与长寿入眠](batches/batch-257.md)
+- [第 258 批 · 六圣齐聚、榜鞭易手与第五十八阶段收束](batches/batch-258.md)
 - [第 235 批 · 血海会军、魏深末领军与阐截来信](batches/batch-235.md)
 - [第 234 批 · 准提登天、红莲转案与第五十五阶段收束](batches/batch-234.md)
 - [第 233 批 · 仙盟散后、万林筠赴劫与西天门来客](batches/batch-233.md)
@@ -288,6 +289,7 @@
 - [第五十五阶段收束复核](reviews/stage-55-review.md)
 - [第五十六阶段收束复核](reviews/stage-56-review.md)
 - [第五十七阶段收束复核](reviews/stage-57-review.md)
+- [第五十八阶段收束复核](reviews/stage-58-review.md)
 - [第五十四阶段收束复核](reviews/stage-54-review.md)
 - [第五十三阶段收束复核](reviews/stage-53-review.md)
 - [第五十二阶段收束复核](reviews/stage-52-review.md)
@@ -339,4 +341,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已精读到第 534 章。太清借太极图让长寿见元始与接引同处，并嘱他在紫霄宫站在天庭一边。
+已精读到第 535 章。六圣已至紫霄，鸿钧将封神榜与打神鞭交长寿，榜名待议。
