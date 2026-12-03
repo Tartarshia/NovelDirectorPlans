@@ -289,6 +289,7 @@
 - [第 280 批 · 灵台拒诱、留信辞师与赴天求援](batches/batch-280.md)
 - [第 281 批 · 土洞会援、南海掳人和推算无应](batches/batch-281.md)
 - [第 282 批 · 南海分工揭晓、幻境种魔与探珠](batches/batch-282.md)
+- [第 283 批 · 归珠、魂石与三尖两刃枪](batches/batch-283.md)
 - [第 235 批 · 血海会军、魏深末领军与阐截来信](batches/batch-235.md)
 - [第 234 批 · 准提登天、红莲转案与第五十五阶段收束](batches/batch-234.md)
 - [第 233 批 · 仙盟散后、万林筠赴劫与西天门来客](batches/batch-233.md)
@@ -317,6 +318,7 @@
 - [第五十九阶段收束复核](reviews/stage-59-review.md)
 - [第六十阶段收束复核](reviews/stage-60-review.md)
 - [第六十一阶段收束复核](reviews/stage-61-review.md)
+- [第六十二阶段收束复核](reviews/stage-62-review.md)
 - [第五十四阶段收束复核](reviews/stage-54-review.md)
 - [第五十三阶段收束复核](reviews/stage-53-review.md)
 - [第五十二阶段收束复核](reviews/stage-52-review.md)
@@ -368,4 +370,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已精读到第 559 章。金灵和孔宣是南海动手者，长寿已种心魔并在幻境扮弥勒。席中荃峒探一颗定海神珠。
+已精读到第 560 章。神珠归公明，虚菩提受制后被放回。杨戬已得兵器，荃峒拟为他寻坐骑。
