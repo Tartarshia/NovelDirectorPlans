@@ -324,6 +324,7 @@
 - [第 315 批 · 四关封界、杨戬压阵与青丘求情](batches/batch-315.md)
 - [第 316 批 · 青丘获准退避、北洲战果与围灵山](batches/batch-316.md)
 - [第 317 批 · 山门诈伤、留影球与搜查灵山](batches/batch-317.md)
+- [第 318 批 · 文净殿辩、搜山口径与花果山现](batches/batch-318.md)
 - [第 235 批 · 血海会军、魏深末领军与阐截来信](batches/batch-235.md)
 - [第 234 批 · 准提登天、红莲转案与第五十五阶段收束](batches/batch-234.md)
 - [第 233 批 · 仙盟散后、万林筠赴劫与西天门来客](batches/batch-233.md)
@@ -358,6 +359,7 @@
 - [第六十五阶段收束复核](reviews/stage-65-review.md)
 - [第六十六阶段收束复核](reviews/stage-66-review.md)
 - [第六十七阶段收束复核](reviews/stage-67-review.md)
+- [第六十八阶段收束复核](reviews/stage-68-review.md)
 - [第五十四阶段收束复核](reviews/stage-54-review.md)
 - [第五十三阶段收束复核](reviews/stage-53-review.md)
 - [第五十二阶段收束复核](reviews/stage-52-review.md)
@@ -409,4 +411,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已精读到第 600 章。卞庄在灵山门口依手势诈伤。长寿展示两段留影后转求搜山，接引同意，天庭实搜；文净被照见血蚊之相后获准求见太白。
+已精读到第 601 章。接引解文净禁制并命其迁洞上山。长寿提出以天庭驰援灵山为对外口径，随后离殿；东洲花果山出现。
