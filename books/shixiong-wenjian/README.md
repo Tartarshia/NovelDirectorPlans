@@ -272,6 +272,7 @@
 - [第 263 批 · 混沌寻府、云霄表心与鲲鹏闯洞](batches/batch-263.md)
 - [第 264 批 · 混沌追速、诱敌回头与鲲鹏受制](batches/batch-264.md)
 - [第 265 批 · 处置鲲鹏、遗物复核与混沌异动](batches/batch-265.md)
+- [第 266 批 · 归途琴画、年记缺页与回峰钟声](batches/batch-266.md)
 - [第 235 批 · 血海会军、魏深末领军与阐截来信](batches/batch-235.md)
 - [第 234 批 · 准提登天、红莲转案与第五十五阶段收束](batches/batch-234.md)
 - [第 233 批 · 仙盟散后、万林筠赴劫与西天门来客](batches/batch-233.md)
@@ -297,6 +298,7 @@
 - [第五十六阶段收束复核](reviews/stage-56-review.md)
 - [第五十七阶段收束复核](reviews/stage-57-review.md)
 - [第五十八阶段收束复核](reviews/stage-58-review.md)
+- [第五十九阶段收束复核](reviews/stage-59-review.md)
 - [第五十四阶段收束复核](reviews/stage-54-review.md)
 - [第五十三阶段收束复核](reviews/stage-53-review.md)
 - [第五十二阶段收束复核](reviews/stage-52-review.md)
@@ -348,4 +350,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已精读到第 542 章。洞中所擒鲲鹏已受处置，长寿返途中查遗物、提出旧蜕假设。绞灭元神的同一瞬，混沌深处另见一双黑眼睁开。
+已精读到第 543 章。归途中长寿拓读残缺年记，返峰还宝；灵娥半月后醒来。度仙门急钟响起，敖乙另在长寿心中报将渡金仙劫。
