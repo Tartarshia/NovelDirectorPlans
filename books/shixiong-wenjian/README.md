@@ -278,6 +278,7 @@
 - [第 269 批 · 南洲守城、塔中逼问与度仙破阵](batches/batch-269.md)
 - [第 270 批 · 灵娥升峰、掌门殒落与遣使问责](batches/batch-270.md)
 - [第 271 批 · 截教查案、天庭迁峰与灵山毁门](batches/batch-271.md)
+- [第 272 批 · 度厄哭徒、分路施压与天庭邀见](batches/batch-272.md)
 - [第 235 批 · 血海会军、魏深末领军与阐截来信](batches/batch-235.md)
 - [第 234 批 · 准提登天、红莲转案与第五十五阶段收束](batches/batch-234.md)
 - [第 233 批 · 仙盟散后、万林筠赴劫与西天门来客](batches/batch-233.md)
@@ -304,6 +305,7 @@
 - [第五十七阶段收束复核](reviews/stage-57-review.md)
 - [第五十八阶段收束复核](reviews/stage-58-review.md)
 - [第五十九阶段收束复核](reviews/stage-59-review.md)
+- [第六十阶段收束复核](reviews/stage-60-review.md)
 - [第五十四阶段收束复核](reviews/stage-54-review.md)
 - [第五十三阶段收束复核](reviews/stage-53-review.md)
 - [第五十二阶段收束复核](reviews/stage-52-review.md)
@@ -355,4 +357,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已精读到第 548 章。敖乙率兵守度仙门，截教开始查案，小琼峰迁入天庭。长寿送季无忧残魂入池，问弥勒旧事后赴灵山砸门。
+已精读到第 549 章。度厄抚门、收李靖并赴灵山哭徒，天庭、仙盟与龙族分路施压。小琼峰安置于太白殿后，灵娥接连收到两场邀见。
