@@ -297,6 +297,7 @@
 - [第 288 批 · 西门善后、轮回见父与交付锦囊](batches/batch-288.md)
 - [第 289 批 · 杨家团聚、木公自防与玄都告急](batches/batch-289.md)
 - [第 290 批 · 单向阵驰援、袖藏与玄都接宝](batches/batch-290.md)
+- [第 291 批 · 玄都解围、鲲鹏邀约与阶段收束](batches/batch-291.md)
 - [第 235 批 · 血海会军、魏深末领军与阐截来信](batches/batch-235.md)
 - [第 234 批 · 准提登天、红莲转案与第五十五阶段收束](batches/batch-234.md)
 - [第 233 批 · 仙盟散后、万林筠赴劫与西天门来客](batches/batch-233.md)
@@ -327,6 +328,7 @@
 - [第六十一阶段收束复核](reviews/stage-61-review.md)
 - [第六十二阶段收束复核](reviews/stage-62-review.md)
 - [第六十三阶段收束复核](reviews/stage-63-review.md)
+- [第六十四阶段收束复核](reviews/stage-64-review.md)
 - [第五十四阶段收束复核](reviews/stage-54-review.md)
 - [第五十三阶段收束复核](reviews/stage-53-review.md)
 - [第五十二阶段收束复核](reviews/stage-52-review.md)
@@ -378,4 +380,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已精读到第 567 章。首批援仙经单向阵驰援玄都，到场辨出鲲鹏。长寿藏云霄袖，借她把乾坤尺和玄黄塔转交玄都。
+已精读到第 568 章。玄都解围，鲲鹏邀外乡人赴混沌后遁走。长寿在金斗内决定暂不赴约，末场另揭鲲鹏想以旧事引人前来。
