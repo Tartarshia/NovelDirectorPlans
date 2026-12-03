@@ -293,6 +293,7 @@
 - [第 284 批 · 杨戬渡劫、提前收网与东天门问罪](batches/batch-284.md)
 - [第 285 批 · 三关赴山、母子重逢与选择西行](batches/batch-285.md)
 - [第 286 批 · 一掌后证、灵山破门与天眼初开](batches/batch-286.md)
+- [第 287 批 · 灵山证誓、父魂揭晓与受封](batches/batch-287.md)
 - [第 235 批 · 血海会军、魏深末领军与阐截来信](batches/batch-235.md)
 - [第 234 批 · 准提登天、红莲转案与第五十五阶段收束](batches/batch-234.md)
 - [第 233 批 · 仙盟散后、万林筠赴劫与西天门来客](batches/batch-233.md)
@@ -322,6 +323,7 @@
 - [第六十阶段收束复核](reviews/stage-60-review.md)
 - [第六十一阶段收束复核](reviews/stage-61-review.md)
 - [第六十二阶段收束复核](reviews/stage-62-review.md)
+- [第六十三阶段收束复核](reviews/stage-63-review.md)
 - [第五十四阶段收束复核](reviews/stage-54-review.md)
 - [第五十三阶段收束复核](reviews/stage-53-review.md)
 - [第五十二阶段收束复核](reviews/stage-52-review.md)
@@ -373,4 +375,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已精读到第 563 章。长寿本体暗随杨戬，玉帝另命木公追赶。杨戬冲至灵山砸门，异象后睁开天眼。
+已精读到第 564 章。杨戬在灵山斩立誓受雷者，获悉父魂曾被救护，接旨为清源妙道真君，当众宣明只听天庭军令。
