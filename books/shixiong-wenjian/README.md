@@ -310,6 +310,7 @@
 - [第 301 批 · 临天殿防备、围捕分工与碧游求援](batches/batch-301.md)
 - [第 302 批 · 灵珠子求差、金鹏试飞与混沌密地](batches/batch-302.md)
 - [第 303 批 · 密地合围、玄黄塔实战与八俘审讯](batches/batch-303.md)
+- [第 304 批 · 秘议紫气、四路遣人和阶段收束](batches/batch-304.md)
 - [第 235 批 · 血海会军、魏深末领军与阐截来信](batches/batch-235.md)
 - [第 234 批 · 准提登天、红莲转案与第五十五阶段收束](batches/batch-234.md)
 - [第 233 批 · 仙盟散后、万林筠赴劫与西天门来客](batches/batch-233.md)
@@ -342,6 +343,7 @@
 - [第六十三阶段收束复核](reviews/stage-63-review.md)
 - [第六十四阶段收束复核](reviews/stage-64-review.md)
 - [第六十五阶段收束复核](reviews/stage-65-review.md)
+- [第六十六阶段收束复核](reviews/stage-66-review.md)
 - [第五十四阶段收束复核](reviews/stage-54-review.md)
 - [第五十三阶段收束复核](reviews/stage-53-review.md)
 - [第五十二阶段收束复核](reviews/stage-52-review.md)
@@ -393,4 +395,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已精读到第 583 章。多宝率诸仙合围，长寿本体进塔试斗，回押八俘。九婴已确认，云霄与金灵使部分俘虏松口。
+已精读到第 584 章。俘虏供出鲲鹏以灵力维系手下。长寿在禁制内向主力说明紫气将作假，返天后分头遣人，并将反刺过自己的飞刀投入阵中待审。
