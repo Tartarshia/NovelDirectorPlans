@@ -318,6 +318,7 @@
 - [第 309 批 · 鲲鹏元神受缚、心脉开门与浪前辈遗文](batches/batch-309.md)
 - [第 310 批 · 鲲鹏号显形与太清示警](batches/batch-310.md)
 - [第 311 批 · 方舟紫气、三十五年与公明劫影](batches/batch-311.md)
+- [第 312 批 · 返洪荒、三次冒名与紫霄召讯](batches/batch-312.md)
 - [第 235 批 · 血海会军、魏深末领军与阐截来信](batches/batch-235.md)
 - [第 234 批 · 准提登天、红莲转案与第五十五阶段收束](batches/batch-234.md)
 - [第 233 批 · 仙盟散后、万林筠赴劫与西天门来客](batches/batch-233.md)
@@ -351,6 +352,7 @@
 - [第六十四阶段收束复核](reviews/stage-64-review.md)
 - [第六十五阶段收束复核](reviews/stage-65-review.md)
 - [第六十六阶段收束复核](reviews/stage-66-review.md)
+- [第六十七阶段收束复核](reviews/stage-67-review.md)
 - [第五十四阶段收束复核](reviews/stage-54-review.md)
 - [第五十三阶段收束复核](reviews/stage-53-review.md)
 - [第五十二阶段收束复核](reviews/stage-52-review.md)
@@ -402,4 +404,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已精读到第 592 章。长寿确认真紫气无法从第二元神剥离，拟使它依附无我主控。三十五年间玄都各路陆续返队，返航时长寿只向云霄分享公明受劫的影像。
+已精读到第 593 章。长寿与云霄返玄都，公明告知三起冒名，长寿纸身恢复主持天庭工作。本体才入五部洲便收到紫霄宫召讯。
