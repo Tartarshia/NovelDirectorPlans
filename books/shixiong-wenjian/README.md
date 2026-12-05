@@ -358,6 +358,7 @@
 - [第 349 批 · 哪吒得名拜师、冀州攻防与妲己入宫](batches/batch-349.md)
 - [第 350 批 · 东海反杀、封神台收魂与龙族临关](batches/batch-350.md)
 - [第 351 批 · 龙族问责、通明殿告状与陈塘水战](batches/batch-351.md)
+- [第 352 批 · 太白压龙、三层玉符与第七十七阶段收束](batches/batch-352.md)
 - [第 235 批 · 血海会军、魏深末领军与阐截来信](batches/batch-235.md)
 - [第 234 批 · 准提登天、红莲转案与第五十五阶段收束](batches/batch-234.md)
 - [第 233 批 · 仙盟散后、万林筠赴劫与西天门来客](batches/batch-233.md)
@@ -393,6 +394,7 @@
 - [第六十六阶段收束复核](reviews/stage-66-review.md)
 - [第六十七阶段收束复核](reviews/stage-67-review.md)
 - [第六十八阶段收束复核](reviews/stage-68-review.md)
+- [第七十七阶段收束复核](reviews/stage-77-review.md)
 - [第五十四阶段收束复核](reviews/stage-54-review.md)
 - [第五十三阶段收束复核](reviews/stage-53-review.md)
 - [第五十二阶段收束复核](reviews/stage-52-review.md)
@@ -444,4 +446,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已精读到第 685 章。龙族在通明殿告状而后出兵。陈塘先疏散，后遭洪水。李靖与哪吒互救，长寿当众现身问责。
+已精读到第 687 章。太白压龙收回雨权，玄雅留陈塘善后。哪吒掌煞，李靖伤及道行。敖广回宫后回忆三层玉符的旧事，手中玉符散去。
