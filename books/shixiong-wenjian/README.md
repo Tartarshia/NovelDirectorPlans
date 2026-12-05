@@ -376,6 +376,7 @@
 - [第 367 批 · 太清受封、玉帝送行与玄都城出洪荒](batches/batch-367.md)
 - [第 368 批 · 借菩提重入洪荒、灵宝议事与接引密令](batches/batch-368.md)
 - [第 369 批 · 玉虚送药、幻灵钉落位与花果山赴约](batches/batch-369.md)
+- [第 370 批 · 方寸山落成、九污泉后证与佛门成立](batches/batch-370.md)
 - [第 235 批 · 血海会军、魏深末领军与阐截来信](batches/batch-235.md)
 - [第 234 批 · 准提登天、红莲转案与第五十五阶段收束](batches/batch-234.md)
 - [第 233 批 · 仙盟散后、万林筠赴劫与西天门来客](batches/batch-233.md)
@@ -416,6 +417,7 @@
 - [第七十九阶段收束复核](reviews/stage-79-review.md)
 - [第八十阶段收束复核](reviews/stage-80-review.md)
 - [第八十一阶段收束复核](reviews/stage-81-review.md)
+- [第八十五阶段收束复核](reviews/stage-85-review.md)
 - [第八十四阶段收束复核](reviews/stage-84-review.md)
 - [第八十三阶段收束复核](reviews/stage-83-review.md)
 - [第八十二阶段收束复核](reviews/stage-82-review.md)
@@ -470,4 +472,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已精读到第 731 章。李长寿借虚菩提身份在洪荒布下幻灵钉，惧留孙等四仙已转入西方教。三百年之约到，灰袍道者引长寿在花果山见补天灵石。
+已精读到第 733 章。方寸山已建，石胎待出。九污泉失去对洪荒的威慑作用，多宝先立大乘佛门。
