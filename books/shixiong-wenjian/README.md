@@ -364,6 +364,7 @@
 - [第 355 批 · 截教婚议、三方赴宴与来客待验](batches/batch-355.md)
 - [第 356 批 · 大禹报卦、公明立誓与第七十九阶段收束](batches/batch-356.md)
 - [第 357 批 · 姜尚申豹下山、金灵有喜与故人撤离预案](batches/batch-357.md)
+- [第 358 批 · 太白一拜、圣母遭囚与薪火回赠](batches/batch-358.md)
 - [第 235 批 · 血海会军、魏深末领军与阐截来信](batches/batch-235.md)
 - [第 234 批 · 准提登天、红莲转案与第五十五阶段收束](batches/batch-234.md)
 - [第 233 批 · 仙盟散后、万林筠赴劫与西天门来客](batches/batch-233.md)
@@ -402,6 +403,7 @@
 - [第七十七阶段收束复核](reviews/stage-77-review.md)
 - [第七十八阶段收束复核](reviews/stage-78-review.md)
 - [第七十九阶段收束复核](reviews/stage-79-review.md)
+- [第八十阶段收束复核](reviews/stage-80-review.md)
 - [第五十四阶段收束复核](reviews/stage-54-review.md)
 - [第五十三阶段收束复核](reviews/stage-53-review.md)
 - [第五十二阶段收束复核](reviews/stage-52-review.md)
@@ -453,4 +455,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已精读到第 699 章。姜尚入朝歌、申豹交游截教诸岛。公明报金灵两条胎儿心脉，长寿已交劝阻话术与故人撤离信符。
+已精读到第 702 章。长寿在凌霄交奏并托玉帝为生灵请愿，赴圣母宫见女娲受困真身。闻仲实请十天君布阵，长寿击碎灰影后，女娲从画本中收下薪火。
