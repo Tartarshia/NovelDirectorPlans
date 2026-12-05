@@ -369,6 +369,7 @@
 - [第 360 批 · 金光死劫、公明开诸天与准提圣陨](batches/batch-360.md)
 - [第 361 批 · 公明夫妇入台、三十三天实成与龙母初见](batches/batch-361.md)
 - [第 362 批 · 魔祖旧战证言、文净受命与太白访商营](batches/batch-362.md)
+- [第 363 批 · 西岐城破、闻仲托梦与第八十二阶段收束](batches/batch-363.md)
 - [第 235 批 · 血海会军、魏深末领军与阐截来信](batches/batch-235.md)
 - [第 234 批 · 准提登天、红莲转案与第五十五阶段收束](batches/batch-234.md)
 - [第 233 批 · 仙盟散后、万林筠赴劫与西天门来客](batches/batch-233.md)
@@ -409,6 +410,7 @@
 - [第七十九阶段收束复核](reviews/stage-79-review.md)
 - [第八十阶段收束复核](reviews/stage-80-review.md)
 - [第八十一阶段收束复核](reviews/stage-81-review.md)
+- [第八十二阶段收束复核](reviews/stage-82-review.md)
 - [第五十四阶段收束复核](reviews/stage-54-review.md)
 - [第五十三阶段收束复核](reviews/stage-53-review.md)
 - [第五十二阶段收束复核](reviews/stage-52-review.md)
@@ -460,4 +462,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已精读到第 713 章。灰衣假借黄龙入隐府，龙母告罗睺遗骸在九污泉。文净已领待机毁莲之命，天庭完成诸殿升层，长寿在闻仲准备进攻西岐时入帐问话。
+已精读到第 714 章。商军破西岐城，闻仲令后军退守，自率残部战死。长寿短阻封神台，闻仲先托梦向帝辛献策，随后入台请罪。
