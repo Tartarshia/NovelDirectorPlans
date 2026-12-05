@@ -378,6 +378,7 @@
 - [第 369 批 · 玉虚送药、幻灵钉落位与花果山赴约](batches/batch-369.md)
 - [第 370 批 · 方寸山落成、九污泉后证与佛门成立](batches/batch-370.md)
 - [第 371 批 · 灵山易主、玉帝护玄雅与石猴扣门](batches/batch-371.md)
+- [第 372 批 · 悟空受法、旧忆重述与出山告别](batches/batch-372.md)
 - [第 235 批 · 血海会军、魏深末领军与阐截来信](batches/batch-235.md)
 - [第 234 批 · 准提登天、红莲转案与第五十五阶段收束](batches/batch-234.md)
 - [第 233 批 · 仙盟散后、万林筠赴劫与西天门来客](batches/batch-233.md)
@@ -418,6 +419,7 @@
 - [第七十九阶段收束复核](reviews/stage-79-review.md)
 - [第八十阶段收束复核](reviews/stage-80-review.md)
 - [第八十一阶段收束复核](reviews/stage-81-review.md)
+- [第八十六阶段收束复核](reviews/stage-86-review.md)
 - [第八十五阶段收束复核](reviews/stage-85-review.md)
 - [第八十四阶段收束复核](reviews/stage-84-review.md)
 - [第八十三阶段收束复核](reviews/stage-83-review.md)
@@ -473,4 +475,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已精读到第 736 章。多宝以如来之名接掌灵山，玉帝护玄雅入斗部。石猴出世后求长生，已到方寸山扣门拜师。
+已精读到第 740 章。孙悟空受法并渡金仙劫，离开方寸山。玉鼎向杨戬重述王长安旧事，金蝉的取经安排已议定。
