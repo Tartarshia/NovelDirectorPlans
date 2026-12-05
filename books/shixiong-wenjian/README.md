@@ -373,6 +373,7 @@
 - [第 364 批 · 帝辛新政、九污泉验牌与商周约局](batches/batch-364.md)
 - [第 365 批 · 牧野用丹、摘星楼与商周局终](batches/batch-365.md)
 - [第 366 批 · 刑台问罪、元始接招与第三阵开局](batches/batch-366.md)
+- [第 367 批 · 太清受封、玉帝送行与玄都城出洪荒](batches/batch-367.md)
 - [第 235 批 · 血海会军、魏深末领军与阐截来信](batches/batch-235.md)
 - [第 234 批 · 准提登天、红莲转案与第五十五阶段收束](batches/batch-234.md)
 - [第 233 批 · 仙盟散后、万林筠赴劫与西天门来客](batches/batch-233.md)
@@ -413,6 +414,7 @@
 - [第七十九阶段收束复核](reviews/stage-79-review.md)
 - [第八十阶段收束复核](reviews/stage-80-review.md)
 - [第八十一阶段收束复核](reviews/stage-81-review.md)
+- [第八十四阶段收束复核](reviews/stage-84-review.md)
 - [第八十三阶段收束复核](reviews/stage-83-review.md)
 - [第八十二阶段收束复核](reviews/stage-82-review.md)
 - [第五十四阶段收束复核](reviews/stage-54-review.md)
@@ -466,4 +468,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已精读到第 723 章。朝歌刑台移至城外，广成子案牵动阐截。通天重伤，太清赴紫霄宫当面质问。
+已精读到第 725 章。太清大道被封，玉帝送李长寿出洪荒后受缚。玄都城抵达鲲鹏秘境，长寿从天外接通虚菩提。
