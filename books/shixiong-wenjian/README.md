@@ -360,6 +360,7 @@
 - [第 351 批 · 龙族问责、通明殿告状与陈塘水战](batches/batch-351.md)
 - [第 352 批 · 太白压龙、三层玉符与第七十七阶段收束](batches/batch-352.md)
 - [第 353 批 · 梦论鸿钧、碧云中箭与封神书院](batches/batch-353.md)
+- [第 354 批 · 敖丙受托、阐截初战与第七十八阶段收束](batches/batch-354.md)
 - [第 235 批 · 血海会军、魏深末领军与阐截来信](batches/batch-235.md)
 - [第 234 批 · 准提登天、红莲转案与第五十五阶段收束](batches/batch-234.md)
 - [第 233 批 · 仙盟散后、万林筠赴劫与西天门来客](batches/batch-233.md)
@@ -396,6 +397,7 @@
 - [第六十七阶段收束复核](reviews/stage-67-review.md)
 - [第六十八阶段收束复核](reviews/stage-68-review.md)
 - [第七十七阶段收束复核](reviews/stage-77-review.md)
+- [第七十八阶段收束复核](reviews/stage-78-review.md)
 - [第五十四阶段收束复核](reviews/stage-54-review.md)
 - [第五十三阶段收束复核](reviews/stage-53-review.md)
 - [第五十二阶段收束复核](reviews/stage-52-review.md)
@@ -447,4 +449,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已精读到第 690 章。鸿钧召长寿入梦论道；哪吒次日实射震天箭，碧云童子已死。石矶携尸与箭寻人，柏鉴收到封神书院蓝图。
+已精读到第 692 章。石矶道躯被烧、残魂入台，阐截初战后各自撤离。长寿题画《封神纪实·决裂》，李府旧家丁纸身消散。
