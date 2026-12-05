@@ -362,6 +362,7 @@
 - [第 353 批 · 梦论鸿钧、碧云中箭与封神书院](batches/batch-353.md)
 - [第 354 批 · 敖丙受托、阐截初战与第七十八阶段收束](batches/batch-354.md)
 - [第 355 批 · 截教婚议、三方赴宴与来客待验](batches/batch-355.md)
+- [第 356 批 · 大禹报卦、公明立誓与第七十九阶段收束](batches/batch-356.md)
 - [第 235 批 · 血海会军、魏深末领军与阐截来信](batches/batch-235.md)
 - [第 234 批 · 准提登天、红莲转案与第五十五阶段收束](batches/batch-234.md)
 - [第 233 批 · 仙盟散后、万林筠赴劫与西天门来客](batches/batch-233.md)
@@ -399,6 +400,7 @@
 - [第六十八阶段收束复核](reviews/stage-68-review.md)
 - [第七十七阶段收束复核](reviews/stage-77-review.md)
 - [第七十八阶段收束复核](reviews/stage-78-review.md)
+- [第七十九阶段收束复核](reviews/stage-79-review.md)
 - [第五十四阶段收束复核](reviews/stage-54-review.md)
 - [第五十三阶段收束复核](reviews/stage-53-review.md)
 - [第五十二阶段收束复核](reviews/stage-52-review.md)
@@ -450,4 +452,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已精读到第 695 章。赵公明、金灵在碧游宫礼成；两教来客同席但分歧仍在。宴末出现疑似大禹的来客，多宝已出门核验。
+已精读到第 696 章。大禹验身后私报伏羲卦象并赠神农孕灵丹。半月大宴散，公明在亲友席立夫妻誓，白泽离席前私报大凶。
