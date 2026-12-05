@@ -366,6 +366,7 @@
 - [第 357 批 · 姜尚申豹下山、金灵有喜与故人撤离预案](batches/batch-357.md)
 - [第 358 批 · 太白一拜、圣母遭囚与薪火回赠](batches/batch-358.md)
 - [第 359 批 · 十绝阵连环、通天禁援与提灯断阵](batches/batch-359.md)
+- [第 360 批 · 金光死劫、公明开诸天与准提圣陨](batches/batch-360.md)
 - [第 235 批 · 血海会军、魏深末领军与阐截来信](batches/batch-235.md)
 - [第 234 批 · 准提登天、红莲转案与第五十五阶段收束](batches/batch-234.md)
 - [第 233 批 · 仙盟散后、万林筠赴劫与西天门来客](batches/batch-233.md)
@@ -405,6 +406,7 @@
 - [第七十八阶段收束复核](reviews/stage-78-review.md)
 - [第七十九阶段收束复核](reviews/stage-79-review.md)
 - [第八十阶段收束复核](reviews/stage-80-review.md)
+- [第八十一阶段收束复核](reviews/stage-81-review.md)
 - [第五十四阶段收束复核](reviews/stage-54-review.md)
 - [第五十三阶段收束复核](reviews/stage-53-review.md)
 - [第五十二阶段收束复核](reviews/stage-52-review.md)
@@ -456,4 +458,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已精读到第 705 章。十绝阵百日期至，提灯道人身份由后章确认为准提。十位先行探阵者魂赴封神台，阵间灵力交换被断，九名阐教金仙及杨戬随即入阵。
+已精读到第 707 章。金光身死，金灵重伤，赵公明与长寿合力弑准提。公明已开二十四诸天，接引仍只见受太清压制。
