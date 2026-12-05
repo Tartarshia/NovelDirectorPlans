@@ -371,6 +371,7 @@
 - [第 362 批 · 魔祖旧战证言、文净受命与太白访商营](batches/batch-362.md)
 - [第 363 批 · 西岐城破、闻仲托梦与第八十二阶段收束](batches/batch-363.md)
 - [第 364 批 · 帝辛新政、九污泉验牌与商周约局](batches/batch-364.md)
+- [第 365 批 · 牧野用丹、摘星楼与商周局终](batches/batch-365.md)
 - [第 235 批 · 血海会军、魏深末领军与阐截来信](batches/batch-235.md)
 - [第 234 批 · 准提登天、红莲转案与第五十五阶段收束](batches/batch-234.md)
 - [第 233 批 · 仙盟散后、万林筠赴劫与西天门来客](batches/batch-233.md)
@@ -411,6 +412,7 @@
 - [第七十九阶段收束复核](reviews/stage-79-review.md)
 - [第八十阶段收束复核](reviews/stage-80-review.md)
 - [第八十一阶段收束复核](reviews/stage-81-review.md)
+- [第八十三阶段收束复核](reviews/stage-83-review.md)
 - [第八十二阶段收束复核](reviews/stage-82-review.md)
 - [第五十四阶段收束复核](reviews/stage-54-review.md)
 - [第五十三阶段收束复核](reviews/stage-53-review.md)
@@ -463,4 +465,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已精读到第 717 章。帝辛推行新政。鸿钧登小琼峰验牌，与李长寿以商周实战定约。
+已精读到第 720 章。周军破牧野、入朝歌，帝辛死于摘星楼。李长寿认输第二阵，鸿钧离峰，朝歌刑台再起争端。
