@@ -382,6 +382,7 @@
 - [第 373 批 · 菩提受锁、地府拘魂与金魂传信](batches/batch-373.md)
 - [第 374 批 · 掌心接头、花果山交战与七旗立起](batches/batch-374.md)
 - [第 375 批 · 接引开镜、哪吒与悟空交锋及二次招安](batches/batch-375.md)
+- [第 376 批 · 玄雅进谏、金线控众与均衡道再现](batches/batch-376.md)
 - [第 235 批 · 血海会军、魏深末领军与阐截来信](batches/batch-235.md)
 - [第 234 批 · 准提登天、红莲转案与第五十五阶段收束](batches/batch-234.md)
 - [第 233 批 · 仙盟散后、万林筠赴劫与西天门来客](batches/batch-233.md)
@@ -422,6 +423,7 @@
 - [第七十九阶段收束复核](reviews/stage-79-review.md)
 - [第八十阶段收束复核](reviews/stage-80-review.md)
 - [第八十一阶段收束复核](reviews/stage-81-review.md)
+- [第八十七阶段收束复核](reviews/stage-87-review.md)
 - [第八十六阶段收束复核](reviews/stage-86-review.md)
 - [第八十五阶段收束复核](reviews/stage-85-review.md)
 - [第八十四阶段收束复核](reviews/stage-84-review.md)
@@ -478,4 +480,4 @@
 - [底本与目录核对](source-issues.md)
 - [目录索引](evidence-index.json) · [已校验进度](progress.json) · [维护说明](WORKFLOW.md)
 
-已精读到第 749 章。悟空在花果山护众条件下接受二次招安，李长寿借菩提相坐莲池边，已查到金蝉。
+已精读到第 752 章。花果山开战，玉帝原令护猴，假太白借名传反令。李长寿分两身显均衡、赴猴兵。
